@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our first year · for Shweta</title>
+<meta name="theme-color" content="#f6d9dd">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..800,100&family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · macrostructure: custom (bespoke) — long-scroll scrapbook, chapters of moments · tone: soft · anchor hue: rose 5°
+ * theme: custom · vibe: "blush, cherry, scrapbook, love letter, warm" · paper oklch(93% 0.04 5) · accent oklch(48% 0.18 18)
+ * fonts: Fraunces (SOFT 100, roman) + DM Sans · hand: Caveat (notes & captions only)
+ * axes: light / high-contrast-serif / warm · nav: floating chapter pill + sheet · footer: statement (finale)
+ * Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5
+ */
+:root{
+  --color-blush: oklch(93% 0.04 5);
+  --color-petal: oklch(85% 0.085 5);
+  --color-rose: oklch(68% 0.17 5);
+  --color-cherry: oklch(48% 0.18 18);
+  --color-cherry-hi: oklch(42% 0.18 18);
+  --color-wine: oklch(29% 0.09 15);
+  --color-cream: oklch(97.5% 0.018 60);
+  --color-peach: oklch(87% 0.075 45);
+  --color-lilac: oklch(86% 0.06 330);
+  --color-butter: oklch(94% 0.07 95);
+  --color-sea: oklch(86% 0.05 220);
+  --color-ink: oklch(26% 0.06 15);
+  --color-ink-soft: oklch(42% 0.07 15);
+  --color-white: oklch(99.5% 0.004 60);
+  --color-tape: oklch(90% 0.06 5 / 0.72);
+  --color-shadow: oklch(30% 0.08 15 / 0.22);
+  --color-scrim: oklch(18% 0.05 15 / 0.86);
+  --color-scratch: oklch(78% 0.06 5);
+  --color-focus: oklch(48% 0.18 18);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-hand: "Caveat", "Bradley Hand", cursive;
+
+  --text-xs: 0.8rem; --text-sm: 0.92rem; --text-md: 1.06rem; --text-lg: 1.25rem;
+  --text-xl: clamp(1.8rem, 6vw, 2.6rem); --text-2xl: clamp(2.4rem, 9vw, 4rem);
+  --text-display: clamp(3.2rem, 15vw, 7rem); --text-hand: 1.6rem;
+
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --space-3xl: 80px; --space-4xl: 128px;
+  --radius-sm: 3px; --radius-md: 14px; --radius-lg: 24px; --radius-pill: 999px;
+  --ease-out: cubic-bezier(.22,1,.36,1); --ease-in: cubic-bezier(.55,0,1,.45); --ease-in-out: cubic-bezier(.65,0,.35,1);
+  --dur-fast: 160ms; --dur-med: 420ms; --dur-slow: 900ms;
+  --measure: 38rem;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip;background:var(--color-blush);color:var(--color-ink);font-family:var(--font-body);font-size:var(--text-md);line-height:1.6;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden;touch-action:none}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,a,label,input{-webkit-tap-highlight-color:transparent}
+img{-webkit-user-drag:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px}
+.km{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--space-md,16px);margin:var(--space-xl,32px) 0;text-align:center}.km b{display:block;font-family:var(--font-display);font-size:clamp(1.5rem,5vw,2.4rem);color:var(--color-cherry);line-height:1}.km span{font-size:.85rem}.km-line{position:relative;border-top:2px dashed var(--color-cherry);height:0;margin-top:-1.2rem}.km-line svg{position:absolute;left:50%;top:-13px;width:24px;height:24px;margin-left:-12px;color:var(--color-cherry)}.km-line span{position:absolute;left:0;right:0;top:16px;font-family:var(--font-hand);font-size:1.3rem;color:var(--color-cherry)}
+.bucket{list-style:none;padding:0;margin:var(--space-lg,24px) 0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}.bucket label{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--color-cream);border-radius:14px;cursor:pointer;min-height:48px}.bucket input{position:absolute;opacity:0;width:1px;height:1px}.bucket .box{flex:none;width:28px;height:28px;border:2px solid var(--color-cherry);border-radius:50%;display:grid;place-items:center}.bucket .box svg{width:16px;height:16px;color:var(--color-cherry);opacity:0;transform:scale(.4);transition:opacity .2s,transform .25s var(--ease-out,ease-out)}.bucket input:checked+.box svg{opacity:1;transform:none}.bucket input:checked~span:last-child{text-decoration:line-through;text-decoration-color:var(--color-cherry);opacity:.7}.bucket input:focus-visible+.box{outline:3px solid var(--color-cherry);outline-offset:2px}
+.tap-letter{display:block;text-align:center;margin-top:var(--space-lg,24px);color:var(--color-petal);font-family:var(--font-hand);font-size:1.5rem;animation:tapPulse 2.2s var(--ease-in-out,ease-in-out) infinite}
+@keyframes tapPulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.04)}}
+.fw{position:fixed;inset:0;z-index:200;background:oklch(12% 0.03 350);display:grid;place-items:center;overflow:hidden;opacity:0;transition:opacity 1.2s ease}
+.fw.on{opacity:1}.fw[hidden]{display:none}
+.fw canvas{position:absolute;inset:0;width:100%;height:100%}
+.fw-flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,oklch(95% 0.06 350),transparent 70%);opacity:0;pointer-events:none}.fw-flash.go{animation:flash .7s ease-out}@keyframes flash{0%{opacity:var(--fa,.3)}100%{opacity:0}}
+.fw-pics{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.fw-pic{position:absolute;width:clamp(120px,24vw,210px);padding:8px 8px 26px;background:oklch(97% 0.01 80);border-radius:4px;box-shadow:0 0 0 1px oklch(100% 0 0 / .4),0 0 40px oklch(80% 0.15 20 / .55),0 0 90px oklch(70% 0.2 0 / .35);transform:translate(-50%,-50%) scale(.15) rotate(var(--r));opacity:0;filter:blur(8px) brightness(2);animation:pic 5.2s cubic-bezier(.2,.8,.2,1) forwards}
+.fw-pic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+@keyframes pic{0%{opacity:0;transform:translate(-50%,-50%) scale(.15) rotate(calc(var(--r)*-2));filter:blur(10px) brightness(2.5)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.06) rotate(var(--r));filter:blur(0) brightness(1.25)}24%{transform:translate(-50%,-50%) scale(1) rotate(var(--r));filter:brightness(1)}78%{opacity:1;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.98) rotate(calc(var(--r) + 3deg))}100%{opacity:0;transform:translate(calc(-50% + var(--dx)*1.3),calc(-50% + var(--dy)*1.3)) scale(.9) rotate(calc(var(--r) + 5deg));filter:blur(4px)}}
+@media (prefers-reduced-motion:reduce){.fw-pic{animation:none;opacity:0}}
+.fw-text{z-index:2}.fw-pics{z-index:3}.fw-x{z-index:4}
+.fw-count{position:absolute;font-family:var(--font-display);font-size:clamp(7rem,30vw,16rem);color:oklch(96% 0.03 350);opacity:0;pointer-events:none;text-shadow:0 0 40px oklch(70% 0.2 0 / .7)}
+.fw-count.pop{animation:cnt .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes cnt{0%{opacity:0;transform:scale(2.2);filter:blur(10px)}30%{opacity:1;transform:scale(1);filter:blur(0)}100%{opacity:0;transform:scale(.6)}}
+.fw-text{position:relative;display:grid;justify-items:center;text-align:center;pointer-events:none;padding:0 16px;opacity:0;transform:scale(.85);filter:blur(12px);transition:opacity 1.6s ease,transform 2.4s cubic-bezier(.2,.8,.2,1),filter 1.6s ease}
+.fw-text.on{opacity:1;transform:none;filter:none}
+.fw-hny{font-family:var(--font-display);font-size:clamp(1.6rem,6vw,3.4rem);letter-spacing:.18em;text-transform:uppercase;color:oklch(90% 0.08 80);text-shadow:0 0 18px oklch(80% 0.15 80 / .8)}
+.fw-year{font-family:var(--font-display);font-weight:800;font-size:clamp(6rem,30vw,17rem);line-height:.9;background:linear-gradient(180deg,oklch(97% 0.04 90),oklch(82% 0.14 75) 45%,oklch(68% 0.2 20));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px oklch(75% 0.18 40 / .65))}
+.fw-bubba{font-family:var(--font-hand);font-size:clamp(3.4rem,14vw,7.5rem);line-height:1;color:oklch(78% 0.16 0);text-shadow:0 0 22px oklch(70% 0.22 0 / .9),0 0 60px oklch(65% 0.24 0 / .6);margin-top:-.1em}
+.fw-sub{margin-top:28px;font-size:.85rem;letter-spacing:.08em;color:oklch(85% 0.03 350 / .7)}
+.fw-go{-webkit-backdrop-filter:blur(6px);position:relative;z-index:5;pointer-events:auto;margin-top:22px;min-height:48px;padding:12px 26px;border-radius:999px;border:1px solid oklch(85% 0.12 0 / .6);background:oklch(62% 0.2 5 / .35);color:#fff;font:600 1rem var(--font-body,inherit);letter-spacing:.02em;cursor:pointer;backdrop-filter:blur(6px);transition:transform .2s var(--ease-out,ease-out),background .2s}.fw-go:hover{background:oklch(62% 0.2 5 / .55)}.fw-go:active{transform:scale(.97)}.fw-go:focus-visible{outline:3px solid oklch(85% 0.12 80);outline-offset:3px}
+.fw-x{position:absolute;top:calc(16px + env(safe-area-inset-top));right:calc(16px + env(safe-area-inset-right));width:48px;height:48px;border-radius:50%;border:1px solid oklch(100% 0 0 / .3);background:oklch(100% 0 0 / .08);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}
+.fw-x:focus-visible{outline:3px solid oklch(85% 0.12 80);outline-offset:2px}
+.fw.shake{animation:shake .5s cubic-bezier(.36,.07,.19,.97)}
+@keyframes shake{10%,90%{transform:translate(-2px,1px)}20%,80%{transform:translate(4px,-2px)}30%,50%,70%{transform:translate(-6px,3px)}40%,60%{transform:translate(6px,-3px)}}
+@media (prefers-reduced-motion:reduce){.fw-text{transition:opacity .2s}.fw-count.pop{animation:none}.tap-letter{animation:none}.fw.shake{animation:none}}
+.film{max-width:min(420px,42svh);margin:var(--space-xl,32px) auto 0;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px oklch(10% 0.05 15 / .55),0 0 0 6px var(--color-cream)}
+.film video{display:block;width:100%;aspect-ratio:9/16;background:oklch(15% 0.04 350)}
+.film-actions{display:grid;justify-items:center;gap:12px;margin-top:var(--space-lg,24px);text-align:center}
+.film-actions .btn{min-height:48px}
+.film-hint{max-width:30rem;font-size:.9rem;opacity:.8}
+.ticket{margin:var(--space-xl,32px) auto;max-width:22rem;padding:22px 26px;border:2px dashed var(--color-cherry);border-radius:18px;background:var(--color-cream);display:grid;gap:6px;text-align:center;opacity:0;transform:translateY(12px) rotate(-2deg);transition:opacity .5s var(--ease-out,ease-out),transform .5s var(--ease-out,ease-out)}.ticket.on{opacity:1;transform:rotate(-2deg)}.ticket b{font-family:var(--font-display);font-size:clamp(2.4rem,8vw,3.4rem);color:var(--color-cherry);line-height:1}.ticket span:not(.hand){font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem}.ticket small{color:var(--color-wine)}@media (prefers-reduced-motion:reduce){.ticket{transition:opacity .15s}}
+.ch-end{display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;margin:var(--space-2xl,48px) auto 0;max-width:34ch}.ch-end svg{flex:none;width:22px;height:22px;color:var(--color-cherry)}.ch-end .hand{font-size:clamp(1.4rem,3.6vw,1.9rem)}
+.hand{font-family:var(--font-hand);font-size:var(--text-hand);line-height:1.1;color:var(--color-cherry)}
+.display{font-family:var(--font-display);font-variation-settings:"SOFT" 100;font-weight:700;line-height:.98;letter-spacing:-.02em;overflow-wrap:anywhere;min-width:0;font-style:normal}
+.wrap{width:min(100% - 2*var(--space-lg), 64rem);margin-inline:auto}
+.prose{max-width:var(--measure)}
+.prose p{margin-top:var(--space-md)}
+.prose p:first-child{margin-top:0}
+.prose em{font-style:italic}
+.btn{display:inline-flex;align-items:center;gap:var(--space-xs);border:0;cursor:pointer;font-weight:700;font-size:var(--text-sm);line-height:1;padding:14px 22px;border-radius:var(--radius-pill);background:var(--color-cherry);color:var(--color-cream);white-space:nowrap;transition:transform var(--dur-fast) var(--ease-out),background var(--dur-fast) var(--ease-out)}
+.btn:hover{background:var(--color-cherry-hi)} .btn:active{transform:scale(.96)}
+.btn.ghost{background:var(--color-white);color:var(--color-cherry);box-shadow:0 2px 10px var(--color-shadow)}
+.btn.ghost:hover{background:var(--color-cream)}
+.heart-svg{width:1em;height:1em;flex:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out)}
+.rv.in{opacity:1;transform:none}
+
+/* floating background hearts */
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.sky svg{position:absolute;bottom:-60px;color:var(--color-rose);opacity:.22;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-120vh) rotate(25deg)}}
+.pop{position:fixed;z-index:90;pointer-events:none;color:var(--color-rose);width:18px;height:18px;animation:pop 1.1s var(--ease-out) forwards}
+@keyframes pop{to{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+main{position:relative;z-index:1}
+
+/* ---------- gate ---------- */
+.gate{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:max(var(--space-lg),env(safe-area-inset-top)) var(--space-lg) max(var(--space-lg),env(safe-area-inset-bottom));background:var(--color-blush);transition:opacity var(--dur-slow) var(--ease-out),visibility 0s linear var(--dur-slow)}
+.gate.gone{opacity:0;visibility:hidden}
+.gate-in{display:flex;flex-direction:column;align-items:center;gap:var(--space-lg);text-align:center}
+.env{position:relative;width:min(320px,78vw);aspect-ratio:3/2;border:0;background:none;cursor:pointer}
+.env .body{position:absolute;inset:0;background:var(--color-petal);border-radius:var(--radius-md);box-shadow:0 20px 50px var(--color-shadow)}
+.env .flap{position:absolute;inset:0 0 40% 0;background:var(--color-rose);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:var(--radius-md) var(--radius-md) 0 0;transform-origin:top;transition:transform var(--dur-slow) var(--ease-in-out)}
+.env .seal{position:absolute;left:50%;top:52%;width:58px;height:58px;margin:-29px 0 0 -29px;color:var(--color-cherry);transition:transform var(--dur-med) var(--ease-out)}
+.env:hover .seal{transform:scale(1.08)}
+.env.open .flap{transform:rotateX(180deg)}
+.env.open .seal{transform:scale(0)}
+.env .to{position:absolute;left:0;right:0;bottom:14%;font-family:var(--font-hand);font-size:1.7rem;color:var(--color-wine)}
+.gate .hint{font-size:var(--text-sm);color:var(--color-ink-soft)}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:var(--space-xl);padding:var(--space-3xl) 0 var(--space-2xl)}
+.hero h1{font-size:var(--text-display)}
+.hero h1 span{color:var(--color-cherry);display:block}
+.hero .lede{font-size:var(--text-lg);max-width:30ch}
+.fan{position:relative;pointer-events:auto;height:clamp(220px,52vw,380px);max-width:560px}
+.pol{position:absolute;background:var(--color-white);padding:7px 7px 26px;box-shadow:0 12px 26px var(--color-shadow);transform:rotate(var(--r))}
+.pol img{width:100%;height:100%;object-fit:cover;background:var(--color-petal)}
+.pol::before{content:"";position:absolute;z-index:1;top:-9px;left:50%;width:58px;height:18px;margin-left:-29px;background:var(--color-tape);transform:rotate(calc(var(--r) * -1.6))}
+.fan .pol{width:44%;aspect-ratio:4/5}
+
+/* counter */
+.counter{display:flex;flex-wrap:wrap;gap:var(--space-sm)}
+.counter div{background:var(--color-white);border-radius:var(--radius-md);padding:var(--space-sm) var(--space-md);min-width:84px;box-shadow:0 4px 14px var(--color-shadow)}
+.counter b{display:block;font-family:var(--font-display);font-variation-settings:"SOFT" 100;font-size:var(--text-xl);line-height:1;color:var(--color-cherry);font-variant-numeric:tabular-nums}
+.counter span{font-size:var(--text-xs);color:var(--color-ink-soft)}
+.scroll-cue{display:flex;align-items:center;gap:var(--space-xs);font-size:var(--text-sm);color:var(--color-ink-soft)}
+.scroll-cue::after{content:"";width:1.5px;height:28px;background:currentColor;animation:cue 1.6s var(--ease-in-out) infinite}
+@keyframes cue{50%{transform:translateY(6px)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:var(--space-md);padding:var(--space-2xl) 0}
+.stat{background:var(--color-cream);border-radius:var(--radius-lg);padding:var(--space-lg);border:1.5px dashed var(--color-petal)}
+.stat b{display:block;font-family:var(--font-display);font-variation-settings:"SOFT" 100;font-size:var(--text-2xl);line-height:.9;color:var(--color-cherry)}
+
+/* ---------- chapters ---------- */
+.chapter{padding:var(--space-4xl) 0 var(--space-3xl);position:relative}
+.chapter.c-cream{background:var(--color-cream)} .chapter.c-petal{background:var(--color-petal)} .chapter.c-peach{background:var(--color-peach)}
+.chapter.c-lilac{background:var(--color-lilac)} .chapter.c-sea{background:var(--color-sea)} .chapter.c-butter{background:var(--color-butter)}
+.chapter.c-wine{background:var(--color-wine);color:var(--color-blush)}
+.chapter.c-wine .hand{color:var(--color-petal)}
+.ch-head{display:flex;flex-direction:column;gap:var(--space-xs);margin-bottom:var(--space-xl)}
+.ch-head .num{font-family:var(--font-hand);font-size:1.4rem;color:var(--color-cherry)}
+.c-wine .ch-head .num{color:var(--color-petal)}
+.ch-head h2{font-size:var(--text-2xl);max-width:16ch}
+.ch-story{font-size:var(--text-md)}
+.ch-story p:first-child::first-letter{font-family:var(--font-display);font-weight:700;font-size:3.2em;float:left;line-height:.85;padding:.06em .08em 0 0;color:var(--color-cherry)}
+.c-wine .ch-story p:first-child::first-letter{color:var(--color-petal)}
+
+/* moments */
+.moments{display:flex;flex-direction:column;gap:var(--space-3xl);margin-top:var(--space-3xl)}
+.moment{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-lg);align-items:center}
+@media(min-width:760px){
+  .moment{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--space-2xl)}
+  .moment:nth-child(even) .stack{order:2}
+}
+.stack{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;margin-inline:auto;border:0;background:none;cursor:zoom-in;padding:0}
+.stack .pol{width:64%;aspect-ratio:4/5;transition:transform var(--dur-med) var(--ease-out)}
+.stack .pol:nth-child(1){left:2%;top:6%;--r:-7deg;z-index:1}
+.stack .pol:nth-child(2){left:34%;top:2%;--r:6deg;z-index:2}
+.stack .pol:nth-child(3){left:16%;top:18%;--r:-1deg;z-index:3}
+.stack.one .pol{left:16%;top:6%;width:68%}
+.stack .pol:nth-child(4){left:10%;top:14%;--r:4deg;z-index:0}
+.stack .pol:nth-child(5){left:24%;top:10%;--r:-4deg;z-index:0}
+.stack .pol{transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s ease}
+.stack .pol:nth-child(2){transition-delay:.03s}.stack .pol:nth-child(3){transition-delay:.06s}.stack .pol:nth-child(4){transition-delay:.09s}.stack .pol:nth-child(5){transition-delay:.12s}
+.stack .count{transition:opacity .3s ease}
+@media (hover:hover){
+  .stack:hover .pol,.stack:focus-visible .pol{box-shadow:0 18px 36px var(--color-shadow)}
+  .stack:hover .pol:nth-child(1),.stack:focus-visible .pol:nth-child(1){transform:translate(-30%,-12%) rotate(-15deg) scale(.82)}
+  .stack:hover .pol:nth-child(2),.stack:focus-visible .pol:nth-child(2){transform:translate(26%,-14%) rotate(13deg) scale(.82)}
+  .stack:hover .pol:nth-child(3),.stack:focus-visible .pol:nth-child(3){transform:translate(0,4%) rotate(-2deg) scale(.9)}
+  .stack:hover .pol:nth-child(4),.stack:focus-visible .pol:nth-child(4){transform:translate(-34%,30%) rotate(9deg) scale(.74);z-index:2}
+  .stack:hover .pol:nth-child(5),.stack:focus-visible .pol:nth-child(5){transform:translate(30%,30%) rotate(-11deg) scale(.74);z-index:2}
+  .stack.one:hover .pol{transform:rotate(-4deg) scale(1.04)}
+  .stack:hover .count{opacity:0}
+  .fan .pol{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .fan:hover .pol:nth-child(1){transform:translate(-14%,-4%) rotate(-16deg)}
+  .fan:hover .pol:nth-child(2){transform:translate(14%,-6%) rotate(15deg)}
+  .fan:hover .pol:nth-child(3){transform:translateY(8%) rotate(-3deg) scale(1.05)}
+  .strip .pol{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+  .strip button:hover .pol{transform:translateY(-10px) rotate(calc(var(--r) * -1.6)) scale(1.04)}
+}
+@media (hover:none){
+  .stack.spread .pol{box-shadow:0 18px 36px var(--color-shadow)}
+  .stack.spread .pol:nth-child(1){transform:translate(-21%,-10%) rotate(-15deg) scale(.82)}
+  .stack.spread .pol:nth-child(2){transform:translate(19%,-12%) rotate(13deg) scale(.82)}
+  .stack.spread .pol:nth-child(3){transform:translate(0,4%) rotate(-2deg) scale(.9)}
+  .stack.spread .pol:nth-child(4){transform:translate(-23%,28%) rotate(9deg) scale(.74);z-index:2}
+  .stack.spread .pol:nth-child(5){transform:translate(21%,28%) rotate(-11deg) scale(.74);z-index:2}
+  .stack.one.spread .pol{transform:rotate(-4deg) scale(1.04)}
+  .stack.spread .count{opacity:0}
+}
+@media (prefers-reduced-motion:reduce){.stack .pol,.fan .pol,.strip .pol{transition:none}}
+.stack .count{position:absolute;z-index:5;right:6%;bottom:8%;background:var(--color-cherry);color:var(--color-cream);font-size:var(--text-xs);font-weight:700;padding:7px 12px;border-radius:var(--radius-pill);box-shadow:0 4px 12px var(--color-shadow)}
+.m-date{font-family:var(--font-hand);font-size:1.4rem;color:var(--color-cherry)}
+.c-wine .m-date{color:var(--color-petal)}
+.m-title{font-family:var(--font-display);font-variation-settings:"SOFT" 100;font-weight:700;font-size:var(--text-xl);line-height:1.05;margin:var(--space-2xs) 0 var(--space-sm)}
+.m-note{max-width:34rem}
+.m-quote{margin-top:var(--space-md);padding:var(--space-md) var(--space-lg);background:var(--color-white);color:var(--color-ink);border-radius:var(--radius-md);font-family:var(--font-hand);font-size:1.5rem;line-height:1.2;box-shadow:0 6px 18px var(--color-shadow);transform:rotate(-1deg);max-width:30rem}
+
+/* hidden notes */
+.peek{margin-top:var(--space-md);display:inline-flex;align-items:center;gap:var(--space-xs);border:1.5px dashed currentColor;background:none;border-radius:var(--radius-pill);padding:10px 16px;cursor:pointer;font-size:var(--text-sm);font-weight:500;color:var(--color-cherry);white-space:nowrap;transition:background var(--dur-fast) var(--ease-out)}
+.peek:hover{background:var(--color-white)}
+.c-wine .peek{color:var(--color-petal)} .c-wine .peek:hover{background:oklch(100% 0 0 / .08)}
+.secret{display:block;max-height:0;overflow:hidden;opacity:0;transition:max-height var(--dur-slow) var(--ease-out),opacity var(--dur-med) var(--ease-out)}
+.secret.open{max-height:30rem;opacity:1}
+.secret .m-quote{transform:rotate(1deg)}
+
+/* scratch */
+.scratch{position:relative;width:min(100%,26rem);aspect-ratio:16/9;border-radius:var(--radius-lg);overflow:hidden;margin-top:var(--space-xl);box-shadow:0 14px 34px var(--color-shadow);background:var(--color-white);color:var(--color-ink)}
+.scratch .under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:var(--space-lg)}
+.scratch .under b{font-family:var(--font-display);font-variation-settings:"SOFT" 100;font-size:var(--text-xl);line-height:1.05;color:var(--color-cherry)}
+.scratch canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:opacity var(--dur-slow) var(--ease-out)}
+.scratch canvas.done{opacity:0;pointer-events:none}
+
+/* meter */
+.meter{margin-top:var(--space-xl);background:var(--color-white);border-radius:var(--radius-lg);padding:var(--space-lg);max-width:30rem;box-shadow:0 8px 22px var(--color-shadow)}
+.meter label{font-weight:700;display:block;margin-bottom:var(--space-sm)}
+.meter input{width:100%;accent-color:var(--color-cherry)}
+.meter output{display:block;margin-top:var(--space-sm);font-family:var(--font-hand);font-size:1.5rem;color:var(--color-cherry);min-height:1.8em}
+
+/* stamp */
+.stamp-zone{margin-top:var(--space-xl);display:flex;align-items:center;gap:var(--space-lg);flex-wrap:wrap}
+.stamp{width:150px;height:150px;border-radius:50%;border:3px double var(--color-cherry);color:var(--color-cherry);display:grid;place-items:center;text-align:center;font-family:var(--font-display);font-weight:800;font-size:1rem;line-height:1.1;letter-spacing:.04em;transform:rotate(-14deg) scale(2.4);opacity:0;transition:transform var(--dur-med) var(--ease-in),opacity var(--dur-fast) var(--ease-in)}
+.stamp.on{transform:rotate(-14deg) scale(1);opacity:1}
+
+/* quiz */
+.quiz{margin-top:var(--space-lg);background:var(--color-white);border-radius:var(--radius-lg);padding:var(--space-lg);max-width:30rem;box-shadow:0 8px 22px var(--color-shadow);color:var(--color-ink)}
+.quiz label{font-weight:700;display:block;margin-bottom:var(--space-sm)}
+.quiz .row{display:flex;gap:var(--space-xs);flex-wrap:wrap}
+.quiz input{flex:1;min-width:0;font:inherit;padding:12px 16px;border-radius:var(--radius-pill);border:1.5px solid var(--color-petal);background:var(--color-cream);color:var(--color-ink)}
+.quiz input:focus-visible{outline:2px solid var(--color-focus);outline-offset:1px}
+.quiz .ans{font-family:var(--font-hand);font-size:1.5rem;color:var(--color-cherry);margin-top:var(--space-sm);min-height:1.6em}
+.quiz .err{font-size:var(--text-sm);color:var(--color-cherry);min-height:1.2em}
+
+/* strip of loose photos */
+.strip{display:flex;gap:var(--space-md);overflow-x:auto;scroll-snap-type:x mandatory;padding:var(--space-lg) var(--space-lg) var(--space-xl);margin-top:var(--space-xl);scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip button{flex:none;width:min(46vw,220px);border:0;background:none;padding:0;cursor:zoom-in;scroll-snap-align:center}
+.strip .pol{position:relative;width:100%;aspect-ratio:4/5}
+.strip button:nth-child(odd) .pol{--r:-3deg} .strip button:nth-child(even) .pol{--r:3deg}
+
+/* her grid */
+.her-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-xs);margin-top:var(--space-xl)}
+.her-grid button{border:0;padding:0;background:none;cursor:zoom-in;aspect-ratio:3/4;overflow:hidden;border-radius:var(--radius-md)}
+.her-grid button:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.her-grid img{width:100%;height:100%;object-fit:cover;transition:transform var(--dur-slow) var(--ease-out)}
+.her-grid button:hover img{transform:scale(1.05)}
+
+/* jar */
+.jar-zone{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-xl);align-items:center;margin-top:var(--space-xl)}
+@media(min-width:760px){.jar-zone{grid-template-columns:auto minmax(0,1fr)}}
+.jar{width:200px;border:0;background:none;cursor:pointer;justify-self:center;transition:transform var(--dur-fast) var(--ease-out)}
+.jar:active{transform:scale(.95) rotate(-3deg)}
+.jar svg{width:100%;height:auto}
+.slip{background:var(--color-white);color:var(--color-ink);border-radius:var(--radius-sm);padding:var(--space-lg) var(--space-xl);font-family:var(--font-hand);font-size:1.7rem;line-height:1.2;box-shadow:0 10px 26px var(--color-shadow);transform:rotate(-1.5deg);min-height:7rem;display:flex;align-items:center}
+.slip.flash{animation:slip var(--dur-med) var(--ease-out)}
+@keyframes slip{from{transform:rotate(-6deg) translateY(16px);opacity:0}}
+.slip-count{font-size:var(--text-sm);opacity:.75;margin-top:var(--space-sm)}
+
+/* open when */
+.envs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:var(--space-md);margin-top:var(--space-xl)}
+.mini-env{position:relative;border:0;cursor:pointer;aspect-ratio:3/2;border-radius:var(--radius-md);background:var(--color-cream);box-shadow:0 8px 22px var(--color-shadow);overflow:hidden;display:flex;align-items:flex-end;padding:var(--space-md);text-align:left;color:var(--color-ink);transition:transform var(--dur-fast) var(--ease-out)}
+.mini-env:hover{transform:translateY(-3px) rotate(-1deg)}
+.mini-env::before{content:"";position:absolute;inset:0 0 45% 0;background:var(--color-petal);clip-path:polygon(0 0,100% 0,50% 100%)}
+.mini-env span{position:relative;font-family:var(--font-hand);font-size:1.45rem;line-height:1.05}
+.mini-env .heart-svg{position:absolute;top:38%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;color:var(--color-cherry)}
+
+/* letter */
+.paper{position:relative;background:var(--color-cream);color:var(--color-ink);padding:var(--space-2xl) var(--space-xl) var(--space-xl);border-radius:var(--radius-sm);box-shadow:0 22px 50px oklch(15% 0.05 15 / .45);transform:rotate(-.8deg);max-width:40rem;margin:var(--space-xl) auto 0;
+  background-image:repeating-linear-gradient(transparent 0 33px, var(--color-petal) 33px 34px);background-position:0 26px}
+.paper p{font-family:var(--font-hand);font-size:1.55rem;line-height:34px;color:var(--color-ink)}
+.paper p + p{margin-top:34px}
+.paper .sign{color:var(--color-cherry);text-align:right}
+
+/* finale */
+.finale{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:var(--space-lg);padding:var(--space-3xl) var(--space-lg);position:relative;overflow:hidden}
+.finale h2{font-size:var(--text-2xl);max-width:14ch}
+.yn{display:flex;gap:var(--space-md);align-items:center;justify-content:center;min-height:120px;position:relative;width:100%;max-width:26rem}
+.yn .no{position:relative;transition:transform var(--dur-med) var(--ease-out)}
+.yay{font-family:var(--font-hand);font-size:2rem;color:var(--color-cherry);min-height:2.4em}
+
+/* nav */
+.chap-btn{position:fixed;z-index:60;right:var(--space-md);bottom:calc(var(--space-md) + env(safe-area-inset-bottom));display:flex;align-items:center;gap:var(--space-xs);border:0;cursor:pointer;background:var(--color-cherry);color:var(--color-cream);font-weight:700;font-size:var(--text-sm);padding:12px 18px;border-radius:var(--radius-pill);box-shadow:0 8px 24px var(--color-shadow);white-space:nowrap;transition:transform var(--dur-fast) var(--ease-out),opacity var(--dur-med) var(--ease-out)}
+.chap-btn:active{transform:scale(.95)}
+.music-btn{position:fixed;z-index:60;left:calc(var(--space-md) + env(safe-area-inset-left));bottom:calc(var(--space-md) + env(safe-area-inset-bottom));display:flex;align-items:center;gap:var(--space-xs);border:0;cursor:pointer;background:var(--color-white);color:var(--color-ink);font-weight:500;font-size:var(--text-xs);padding:11px 15px;border-radius:var(--radius-pill);box-shadow:0 8px 24px var(--color-shadow);white-space:nowrap}
+.music-btn[hidden]{display:none}
+.music-btn .eq{display:inline-flex;gap:2px;align-items:flex-end;height:11px}
+.music-btn .eq b{width:2px;height:4px;background:var(--color-cherry)}
+.music-btn.playing .eq b{animation:eq .9s var(--ease-in-out) infinite alternate}
+.music-btn.playing .eq b:nth-child(2){animation-delay:.3s}.music-btn.playing .eq b:nth-child(3){animation-delay:.6s}
+@keyframes eq{to{height:11px}}
+.progress{position:fixed;z-index:61;top:0;left:0;height:3px;width:100%;background:var(--color-cherry);transform-origin:left;transform:scaleX(0)}
+
+/* sheets / modals */
+.modal{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:var(--space-md);background:var(--color-scrim);opacity:0;visibility:hidden;transition:opacity var(--dur-med) var(--ease-out),visibility 0s linear var(--dur-med)}
+.modal.open{opacity:1;visibility:visible;transition:opacity var(--dur-med) var(--ease-out)}
+.modal .x{position:absolute;top:calc(var(--space-md) + env(safe-area-inset-top));right:var(--space-md);width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;background:var(--color-white);color:var(--color-ink);font-size:1.4rem;line-height:1;z-index:3}
+.lb-fig{display:flex;flex-direction:column;align-items:center;gap:var(--space-md);max-width:min(92vw,560px);width:100%}
+.lb-fig .pol{position:relative;width:100%;--r:-1deg;padding:10px 10px 56px}
+.lb-fig .pol img{width:100%;height:auto;max-height:62svh;object-fit:contain;background:var(--color-cream)}
+.lb-cap{position:absolute;left:14px;right:14px;bottom:10px;font-family:var(--font-hand);font-size:1.35rem;line-height:1.1;color:var(--color-ink);text-align:center}
+.lb-nav{display:flex;gap:var(--space-md);align-items:center;color:var(--color-cream);font-size:var(--text-sm)}
+.lb-nav button{width:48px;height:48px;border-radius:50%;border:0;background:var(--color-white);color:var(--color-cherry);cursor:pointer;font-size:1.3rem}
+.note-card{position:relative;background:var(--color-cream);color:var(--color-ink);max-width:30rem;width:100%;border-radius:var(--radius-sm);padding:var(--space-2xl) var(--space-xl) var(--space-xl);box-shadow:0 22px 60px oklch(10% 0.05 15 / .5);transform:rotate(-1deg);max-height:86svh;overflow:auto;
+  background-image:repeating-linear-gradient(transparent 0 33px, var(--color-petal) 33px 34px);background-position:0 26px}
+.note-card h3{font-family:var(--font-display);font-variation-settings:"SOFT" 100;font-weight:700;font-size:var(--text-lg);color:var(--color-cherry);margin-bottom:var(--space-md);line-height:1.2}
+.note-card p{font-family:var(--font-hand);font-size:1.5rem;line-height:34px}
+.note-card p + p{margin-top:34px}
+.note-card img{width:70%;margin:var(--space-lg) auto 0;border:7px solid var(--color-white);box-shadow:0 8px 20px var(--color-shadow);transform:rotate(2deg)}
+.menu{background:var(--color-cream);border-radius:var(--radius-lg);padding:var(--space-xl);width:min(100%,26rem);box-shadow:0 22px 60px oklch(10% 0.05 15 / .5)}
+.menu ol{list-style:none;display:flex;flex-direction:column;gap:2px;margin-top:var(--space-md)}
+.menu a{display:flex;gap:var(--space-sm);align-items:baseline;padding:10px 12px;border-radius:var(--radius-md);text-decoration:none;color:var(--color-ink);font-weight:500}
+.menu a:hover{background:var(--color-petal)}
+.menu a span{font-family:var(--font-hand);font-size:1.25rem;color:var(--color-cherry);min-width:1.6em}
+
+footer.end{text-align:center;padding:var(--space-2xl) var(--space-lg) var(--space-4xl);font-size:var(--text-sm);color:var(--color-ink-soft)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:120ms!important}
+  .rv{transform:none}
+  .sky{display:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body class="locked">
+<div class="progress" id="progress"></div>
+<div class="sky" id="sky" aria-hidden="true"></div>
+
+<!-- gate -->
+<div class="gate" id="gate">
+  <div class="gate-in">
+    <p class="hand" id="gateHello"></p>
+    <button class="env" id="env" type="button" aria-label="Open your letter">
+      <span class="body"></span><span class="flap"></span>
+      <svg class="seal" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2.1 0 3.7 1.2 5.4 3.1 1.7-1.9 3.3-3.1 5.4-3.1 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg>
+      <span class="to" id="gateTo"></span>
+    </button>
+    <p class="hint">tap the heart to open (sound on, if you can)</p>
+  </div>
+</div>
+
+<main id="main"></main>
+
+<button class="music-btn" id="musicBtn" type="button" aria-pressed="false" hidden><span class="eq"><b></b><b></b><b></b></span><span id="musicLabel">play our song</span></button>
+<button class="chap-btn" id="chapBtn" type="button" aria-haspopup="dialog"><svg class="heart-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2.1 0 3.7 1.2 5.4 3.1 1.7-1.9 3.3-3.1 5.4-3.1 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg>Chapters</button>
+
+<div class="modal" id="lb" role="dialog" aria-modal="true" aria-label="Photo">
+  <button class="x" type="button" data-close aria-label="Close">×</button>
+  <div class="lb-fig">
+    <figure class="pol"><img id="lbImg" alt=""><figcaption class="lb-cap" id="lbCap"></figcaption></figure>
+    <div class="lb-nav"><button type="button" id="lbPrev" aria-label="Previous photo">‹</button><span id="lbCount"></span><button type="button" id="lbNext" aria-label="Next photo">›</button></div>
+  </div>
+</div>
+<div class="modal" id="noteModal" role="dialog" aria-modal="true" aria-label="Note">
+  <button class="x" type="button" data-close aria-label="Close">×</button>
+  <div class="note-card" id="noteCard"></div>
+</div>
+<div class="modal" id="menuModal" role="dialog" aria-modal="true" aria-label="Chapters">
+  <button class="x" type="button" data-close aria-label="Close">×</button>
+  <nav class="menu"><p class="hand">jump to a chapter</p><ol id="menuList"></ol></nav>
+</div>
+
+<div class="fw" id="fw" role="dialog" aria-modal="true" aria-label="Happy New Year 2027, Bubba" hidden>
+  <canvas id="fwCanvas" aria-hidden="true"></canvas>
+  <div class="fw-flash" id="fwFlash" aria-hidden="true"></div>
+  <div class="fw-pics" id="fwPics" aria-hidden="true"></div>
+  <div class="fw-count" id="fwCount" aria-hidden="true"></div>
+  <div class="fw-text" id="fwText">
+    <span class="fw-hny">Happy New Year</span>
+    <span class="fw-year">2027</span>
+    <span class="fw-bubba">Bubba</span>
+    <span class="fw-sub">tap anywhere for more fireworks</span>
+    <button class="fw-go" type="button" id="fwGo">open our story ♥</button>
+  </div>
+  <button class="fw-x" type="button" id="fwClose" aria-label="Close the fireworks">&times;</button>
+</div>
+<audio id="audio" preload="auto" loop></audio>
+
+<script>
+/* ==================================================================
+   HARSH — EVERYTHING YOU MIGHT WANT TO EDIT IS IN THIS BLOCK.
+   Change any words you like. Photos live in the "p" and "img" folders.
+
+   SONGS: put mp3 files in a folder called "music" next to this file,
+   then fill in SONG, e.g. { title:"Song name", artist:"Singer", file:"music/our-song.mp3" }
+   ================================================================== */
+const HER = "Shweta", ME = "Harsh";
+const SONG = { title:"Perfect", artist:"Ed Sheeran", file:"music/perfect.m4a" };
+const START = "2026-02-22T00:00:00";      // the day we started dating
+const GO_TO_PLACE = "Therapy, Borivali";                   // name of our go-to place (answer to the quiz). Leave "" to keep it a sweet secret.
+
+/* how many photos each day has in p/ (made automatically, don't edit) */
+const N = {"2025-11-19":1,"2025-12-24":1,"2025-12-31":4,"2026-01-18":2,"2026-01-19":2,"2026-01-27":2,"2026-01-31":6,"2026-02-01":8,"2026-02-14":1,"2026-02-17":2,"2026-02-21":2,"2026-02-23":4,"2026-02-25":6,"2026-02-27":3,"2026-03-01":4,"2026-03-02":2,"2026-03-08":4,"2026-03-13":3,"2026-03-19":2,"2026-03-21":4,"2026-03-29":2,"2026-03-30":6,"2026-03-31":1,"2026-04-12":5,"2026-04-16":5,"2026-04-18":5,"2026-04-21":3,"2026-04-25":3,"2026-04-28":4,"2026-05-01":4,"2026-05-09":5,"2026-05-16":6,"2026-05-19":2,"2026-05-23":2,"2026-05-24":2,"2026-05-29":4,"2026-05-30":5,"2026-06-04":2,"2026-07-12":3,"2026-07-22":2,"2026-08-01":2,"2026-08-09":2,"2026-08-13":2,"2026-08-20":2,"2026-09-14":2,"2026-09-18":4,"2026-10-08":2,"2026-10-17":5,"2026-10-23":6,"2026-10-24":5,"2026-11-03":4,"2026-11-12":2,"2026-11-24":3,"2026-12-12":1};
+
+/* chapters → moments. "days" pulls every photo from those dates; "extra" adds more files; "skip" hides files. */
+const CHAPTERS = [
+ { id:"friends", end:"I didn’t know it yet, but I was already yours.", bg:"c-cream", label:"chapter one", title:"Benchmates, then soulmates",
+   story:[
+    `Before any of this, you were just the girl in my row. Then, one day, you were sitting beside me, and somehow you never moved back. Benchmates. Then best friends. The kind who saved each other a seat, shared every deadline, every lunch, every bad joke, and somehow ended up in every photo together.`,
+    `One long day at MDRC, we both sat through the IDA internship process together, side by side, from morning till night. I made it and you didn’t, and you still stayed right there with me, cheering like it was your own win. And look at you now: MG, then IndiaMART. That day was never the end of your story, bubba. Maybe that’s when I should have known.`,
+    `You got your VIT degree, we rang in New Year’s Eve in Kavi Nagar with balloons I bought you, we did metro rides and Big Chill cakes as your little entourage. And somewhere in all of that, quietly, without telling anyone (not even myself), I was falling for my best friend.`],
+   moments:[
+    { days:["2025-11-19"], date:"19 November 2025", title:"Prom night (obviously not my prom XD)", note:"We’d spent the whole day together at MDRC, both sitting for the IDA internship process, and this photo is from right after, at prom night. I got the internship the very next day. We went through all of it together, even before we were us." },
+    { days:["2025-12-24"], date:"24 December 2025", title:"Your VIT degree", note:"Tanish handed you the degree you worked so hard for at VIT. I was so proud of you, and I wasn’t even your boyfriend yet. I just knew I wanted to be standing next to you for every win after that." },
+    { days:["2025-12-31"], date:"31 December 2025 · Kavi Nagar", title:"New Year’s Eve, with balloons", note:"We went out for dinner in Kavi Nagar on the 31st, and I got you balloons. You held them like a pure-hearted little kid, grinning at everyone on the street. Then a whole silly night with Yash and Tanish. Neither of us knew 2026 was going to be the year of us." },
+    { days:["2026-01-18"], date:"18 January", title:"Your entourage & Big Chill", note:"Me, Tanish and the gang, all just your entourage for the day. A crowded metro, cake at Big Chill Cakery, and me looking over at you like… my god, she’s so beautiful." },
+    { days:["2026-01-19","2026-01-27"], date:"January", title:"Bench mates (and then soulmates)", note:"Metro rides where we look weirdly similar. Classroom selfies. Just benchmates XD. You, busy with idk what, and me, sneaking photos of you, already a little more than a benchmate in my head." }]},
+
+ { id:"mussoorie", end:"Hills, cold air, and the moment I knew it was you.", bg:"c-sea", label:"chapter two", title:"Mussoorie, where I knew",
+   story:[
+    `Then came Mussoorie. Me in my white sweater, you in that red scarf, Yash and Tanish making noise all around us, and hills in every direction.`,
+    `This is where I realised it. Properly. Somewhere between the warm café, the sleepy dorm selfies and the cold walk down Mall Road, I looked at you laughing with your nose all red, and I just knew. It was you. It had been you for a while.`,
+    `Look at these photos. Beauty in the background and in the foreground. You can see the chemistry in every single one, even the ones where we’re pretending to just be friends.`],
+   moments:[
+    { days:["2026-01-31"], extra:["p/x-wa-25.jpg"], date:"31 January", title:"White sweater, red scarf", note:"The café (so good), the best photo of us I think, the dorm selfie, and Yash with us. Our most-photographed day of the whole year, and it makes sense. I didn’t want to forget a second.", secret:"This is the trip where I realised I liked you. Like, really liked you. I just didn’t say it for three more weeks." },
+    { days:["2026-02-01"], date:"1 February", title:"Mall Road, and the best friends", note:"A slow, lazy morning, then all of us ready for the Mall Road trip. You pretending to be amazed by Tanish’s looks (rude). The best friends. And me, standing next to you, in complete awe of you.", secret:"“Beauty in the background and in the foreground.” I meant the hills second." }]},
+
+ { id:"confession", end:"Best phone call of my life. I still replay it.", bg:"c-petal", label:"chapter three", title:"The night Yash couldn’t keep a secret",
+   story:[
+    `On Valentine’s Day I wanted to tell you so badly. I had the words ready. But my guts left the chat.`,
+    `By then I think you had fallen for me, and I had definitely fallen for you. I was acting all nonchalant, who-cares attitude, while inside I was a kid planning a hundred ways to tell you.`,
+    `On 21 February, at CDL outside the boys’ hostel, I finally told Yash how I felt. I was so nervous. And Yash, being Yash, held it in for exactly one day.`,
+    `The next day was the seniors’ farewell party, and while I was there, he went and confessed everything to you on my behalf. I was a nervous wreck, staring at my phone. Then you called me.`,
+    `And of course, you teased me first. You wouldn’t say anything until I said it myself, out loud, with my heart going crazy. So I did. And then you said it back.`,
+    `Scratch the card below to see what you said.`,
+    `That same night, somewhere between 1 and 2 am on 22 February, I told you I love you for the first time. I’ve meant it more every single day since.`],
+   scratch:{ top:"What you said on that call…", reveal:"“I have the same feelings for you.”", sub:"and that was the start of us · 22 February 2026" },
+   moments:[
+    { days:["2026-02-14"], extra:["p/x-ph-01.jpg"], date:"14 February", title:"My guts left the chat", note:"Valentine’s Day. Hearts on the walls at Offline, on a date before we were even dating. I wanted to say it so badly. I didn’t." },
+    { days:["2026-02-17"], date:"17 February", title:"Acting nonchalant", note:"You had fallen for me, and same here. Me with my who-cares attitude, and inside, a kid thinking about how to tell you." },
+    { days:["2026-02-21"], date:"21 February · CDL", title:"The night I told Yash", note:"The day I was so nervous because I told Yash about my feelings at CDL, outside the boys’ hostel. Big mistake. Best mistake." },
+    { days:["2026-02-23"], date:"23 February · Offline", title:"Our first date", note:"Pizza, pasta, cold coffee, and Donald’s chicken seekh (so good). And a lot of touchy-touchy from me. You were so awkward. I regret nothing.", meter:true },
+    { days:["2026-02-25"], date:"25 February", title:"Offline again, and Qawwali night", note:"Offline again and again. Then Qawwali night, under the lights, with music everywhere and you right next to me. You with your friends, and me proudly doing my boyfriend duties, holding all your stuff." },
+    { days:["2026-02-27"], date:"27 February · Tunday Kababi", title:"Classroom romance, and Tunday", note:"Classroom romance by day. That evening you were feeling really low, so I took you to our second favourite place, Tunday Kababi, and just sat with you till you smiled again. That’s a promise, by the way: whenever you’re low, I’ll be right there with you." }]},
+
+ { id:"march", end:"Our first month, and already my favourite one.", bg:"c-lilac", label:"chapter four", title:"Our first month",
+   story:[
+    `March was our first month, and it was chaos in the best way.`,
+    `Holi, our first festival together, where Yash and Tanish kept throwing you in the mud until you got irritated and stomped off, while the three of us were completely dead. Library romance. My first trip home to Varanasi as your boyfriend, and missing you the whole time.`,
+    `Then our first official date at CP, and after it, our first Airbnb. So fun. Then your interview, and the day you got placed. We celebrated like crazy. And the Chinar gang signed off from first year.`],
+   moments:[
+    { days:["2026-03-01"], extra:["p/x-ph-00.jpg"], date:"1 March · Holi", title:"Our first Holi (and just look at her)", note:"Our first Holi together. Yash and Tanish threw you in the mud again and again until you got irritated and left. P.S. the three of us were dead. And me, colour all over my face, being the support you always need." },
+    { days:["2026-03-02"], date:"2 March", title:"Library romance, then Varanasi", note:"Library romance, and right after it I left for Varanasi, my hometown, for the first time since we started dating. I told my city all about you, and I missed you every single day." },
+    { days:["2026-03-08"], date:"8 March · CP", title:"Our first official date, and our first Airbnb", note:"Our first official date, at CP. I kept looking at you instead of the road. Baby you. So cute. And after the date, our first Airbnb. Our own little space, just the two of us, talking and laughing till late. <3" },
+    { days:["2026-03-13"], date:"13 March", title:"Your interview, and you got placed!", note:"Benchmates again. Then the day you gave your interview (I was more nervous than you), and the day you got placed. I was so, so proud. We celebrated you all day, as we should." },
+    { days:["2026-03-19","2026-03-21"], date:"Late March", title:"Chinar gang signs off", note:"Me admiring you, as always. A group photo with the legends, and the Chinar gang signing off from first year." },
+    { days:["2026-03-29"], date:"29 March", title:"Chef Harsh (and his assistant)", note:"You ‘helping’ me cook. P.S. I cooked it. You were just posing. But honestly, a kitchen with you in it is my favourite kitchen." }]},
+
+ { id:"mg", end:"Go get ’em, MG girl. I’ll be your loudest cheerleader, always.", bg:"c-butter", label:"chapter five", title:"Your first day at MG",
+   story:[
+    `Before Mumbai, one last crazy-fun night together. Korean buns (your love) and me stuffing my face into yours.`,
+    `And then: your first corporate touchpoint, at MG. I was so proud of you. Tap the stamp to make it official.`],
+   stamp:"OFFICIALLY<br>AN MG<br>GIRL",
+   moments:[
+    { days:["2026-03-30"], date:"30 March", title:"So much fun XDD", note:"Cake, Korean buns (your true love), and me stuffing my face into yours. One last night before the big city." },
+    { days:["2026-03-31"], date:"31 March · MG", title:"Your first corporate touchpoint", note:"Your joining day at MG. Smart, brave, a little nervous, and about to take on Mumbai. I couldn’t stop smiling. My girl, all grown up and corporate." }]},
+
+ { id:"mumbai", end:"A city of twenty million people, and I only ever looked for you.", bg:"c-peach", label:"chapter six", title:"Mumbai, our city",
+   story:[
+    `Then we both moved to Mumbai for our internships: me at Intellect Design Arena, you at MG. Two corporate baddies in one big city.`,
+    `I met you after 15 whole days for our first Mumbai date, and it was so heartwarming and fun to see you again.`,
+    `After that, Mumbai became ours. Sunsets at Versova after signing off. Never-ending beach dates. You picking me up from office and auto rides to cafés in that aesthetic Mumbai lighting. Doolally, Social, Café Loco, our Tuesday rituals, our first Airbnb in Mumbai, you sneaking into my guest house, and Therapy in Borivali, our go-to place. I’ll test you on that one below.`],
+   moments:[
+    { days:["2026-04-12"], date:"12 April", title:"Our first date in Mumbai", note:"Fifteen days apart felt like forever. Then I saw you, and the whole city just went quiet for a second. So heartwarming. So much fun. So you." },
+    { days:["2026-04-16"], extra:["p/x-wa-21.jpg"], date:"16 April · Versova", title:"Versova beach, at sunset", note:"Watched the sunset at Versova beach. Both of us corporate baddies, fresh off signing off for the day." },
+    { days:["2026-04-18"], date:"18 April · Social", title:"Café hopping, tired her", note:"You were so tired from work and still came café hopping at Social with me. Sleepy eyes, still laughing at my jokes. Tired you is still my favourite company." },
+    { days:["2026-04-21"], date:"21 April · Doolally", title:"Doolally", note:"Doolally, Mumbai. So fun." },
+    { days:["2026-04-25"], date:"25 April", title:"Our go-to place", note:"Good food, good drinks, and the two of us, again and again. You know this place. But can you name it?", quiz:true },
+    { days:["2026-04-28"], extra:["p/x-wa-03.jpg"], date:"28 April", title:"Office pick-ups & never-ending beach dates", note:"You’d pick me up from office, we’d take an auto to the café (in that aesthetic Mumbai auto lighting), and somehow it always ended at the beach. Never-ending beach dates." },
+    { days:["2026-05-01"], date:"1 May", title:"Our first Airbnb in Mumbai", note:"Our first Airbnb in Mumbai XDD. A big, busy city, and one tiny corner of it that was just ours." },
+    { days:["2026-05-09"], date:"9 May", title:"Guess where, again", note:"Our place again? You tell me.", quiz:true },
+    { days:["2026-05-16"], extra:["p/x-wa-04.jpg"], date:"16 May", title:"Korean photobooth XD", note:"The Korean photobooth and our poses. So fun." },
+    { days:["2026-05-19","2026-05-23","2026-05-24"], extra:["p/x-wa-15.jpg"], date:"Late May", title:"Tuesday rituals & guest-house sneaking", note:"Tuesdays were MG’s day off, so Tuesdays became ours: you, me, Vasu and Yash, café after café, the thing I looked forward to all week. You sneaking into my guest house. A Café Loco mirror selfie. A place with bad food and good company (company always wins)." },
+    { days:["2026-05-29","2026-05-30"], extra:["p/x-wa-17.jpg"], date:"End of May", title:"Flowers, and cutu mera", note:"Flowers, and you holding them like they were the best thing in the world. Cutu mera. Cab selfies, and some GOOD FOOOODDDD." },
+    { days:["2026-06-04"], date:"4 June", title:"The best companion", note:"Mutton ghee roast, tandoori chicken (so good) and lots of laughing. Mumbai was new and loud and a little scary, and you made it feel like home. The best companion I could have asked for." }]},
+
+ { id:"college", end:"Same campus, same benches, completely different us. And still, every day, I choose you.", bg:"c-cream", label:"chapter seven", title:"Back to college",
+   story:[
+    `Back at college, and back to our places: lazy afternoons, just you and me. Mandatory Offline visits. Khan Market dates where you and your sushi took on the whole world. Champa Gali and Jugmug Thela on the way back from Gurgaon, where Shivam left your bike.`,
+    `SSR days, where you were the laal-baal-wali didi with your little munchkins, and so invested in all of them. Social in Hauz Khas, Majnu ka Tilla, dandiya night in a full fit even with a shortlist the next morning, and a Diwali party where you took care of me like a baby.`,
+    `Then placement season. You came to cheer for everyone, I got placed at LeadSquared and you celebrated me like it was your own win, Oichii for the best dumplings and ramen of my life, the Saras food festival at Sunder Nursery as winter came back. And then, on 14 December, you got placed at IndiaMART. Lessgo, bubba.`],
+   moments:[
+    { days:["2026-07-12","2026-07-22"], date:"July", title:"Lazy days, back home", note:"Back at college. Lazy afternoons, just you and me, doing absolutely nothing and loving it. And the mandatory Offline visit, once again." },
+    { days:["2026-08-01"], extra:["p/x-wa-06.jpg"], date:"1 August · Khan Market", title:"Khan Market", note:"I took you to Khan Market and we had the best food. You and your sushi against the whole world." },
+    { days:["2026-08-09"], date:"9 August · Saket", title:"Champa Gali & Jugmug Thela", note:"A cute little date at Champa Gali and Jugmug Thela in Saket, on our way back from Gurgaon, where Shivam had left your bike." },
+    { days:["2026-08-13","2026-08-20"], date:"August", title:"SSR days", note:"SSR days. Pure soul. The laal-baal-wali didi, all invested in her kids, so patient and so kind. Watching you with them made me fall for you all over again." },
+    { days:["2026-09-14","2026-09-18"], date:"September · Hauz Khas", title:"Social, Hauz Khas", note:"That cute little outfit (so good looking). Then Social in Hauz Khas with Soham and Tanish. Just look at you." },
+    { days:["2026-10-08"], date:"8 October", title:"Her little munchkins", note:"SSR days with your little munchkins, and our mandatory attendance selfie." },
+    { days:["2026-10-17"], date:"17 October · Majnu ka Tilla", title:"Majnu ka Tilla", note:"I took you to Majnu ka Tilla and we had so much fun. Again, look at you. We look good, right?" },
+    { days:["2026-10-23"], extra:["p/x-wa-11.jpg","p/x-wa-19.jpg"], date:"23 October", title:"Dandiya night", note:"Dandiya night. A company shortlist the next morning, and you still pulled off the fit, because why not. Beautiful Shweta <3" },
+    { days:["2026-10-24"], date:"24 October", title:"Diwali party", note:"Diwali party fits, matching and pink. And when I fell asleep, you took care of me like a baby. Nobody has ever looked after me the way you do." },
+    { days:["2026-11-03"], date:"3 November", title:"Placement season (and my LeadSquared!)", note:"Placement season began. I was already placed by then, so I came to support everyone. Then my placement celebration: LeadSquared!" },
+    { days:["2026-11-12"], date:"12 November · Safdarjung", title:"Oichii", note:"Our Oichii date at Safdarjung. The best dumplings and ramen I’ve had till date." },
+    { days:["2026-11-24"], extra:["p/x-ph-02.jpg","p/x-ph-05.jpg"], date:"24 November · Sunder Nursery", title:"Saras food festival", note:"The best food at the Saras food festival in Sunder Nursery. The winters are back." },
+    { days:["2026-12-12"], extra:["p/x-ph-04.jpg"], date:"14 December", title:"You got placed at IndiaMART!", note:"LESSGO. You got placed at IndiaMART on 14 December. The proudest I’ve been all year. You did that, bubba. All you. (And a random selfie from that week, because we can’t help ourselves.)" }]},
+];
+
+/* captions for single photos (shown in the pop-up). Edit freely. */
+const CAP = {
+ "2025-11-19-1":"Prom night. Look at you, so bhand XD","2025-12-24-1":"Tanish handing you your VIT degree. So proud.","2025-12-31-1":"Bhand us, out for dinner in Kavi Nagar. I got you balloons, my pure-hearted kid.","2025-12-31-4":"A fun night with Yash and Tanish",
+ "2026-01-18-1":"Her entourage for the day, and just look at her. My god.","2026-01-18-2":"Big Chill Cakery","2026-01-19-1":"Metro ride. We look similar?","2026-01-19-2":"Bench mates, and then soulmates after.","2026-01-27-1":"Just benchmates XD","2026-01-27-2":"Busy with idk what.",
+ "2026-01-31-1":"The Mussoorie trip","2026-01-31-2":"The best photo of us, I think.","2026-01-31-4":"The café. So good.","2026-01-31-5":"Only love","2026-01-31-6":"Yash and us","x-wa-25":"Mussoorie dorm selfie",
+ "2026-02-01-1":"Beauty in the background and the foreground","2026-02-01-2":"All bundled up for the Mall Road trip","2026-02-01-4":"BEAUTY. In complete awe.","2026-02-01-5":"Shweta, amazed by Tanish’s looks","2026-02-01-6":"The best friends",
+ "2026-02-14-1":"Felt like saying it to you. My guts left the chat.","x-ph-01":"An Offline date, before we were even dating","2026-02-17-1":"You’d fallen for me, and same here. Me trying to be nonchalant.","2026-02-21-1":"The day I told Yash, at CDL outside the boys’ hostel. So nervous.",
+ "2026-02-23-1":"First date: pizza, pasta, cold coffee, and a lot of touchy from me","2026-02-23-2":"Donald’s chicken seekh. So good.","2026-02-25-1":"Offline, again and again","2026-02-25-3":"Qawwali night, music and you","2026-02-25-4":"Offline","2026-02-25-5":"Boyfriend duties: holding her stuff","2026-02-25-6":"Shweta, her friends, and me",
+ "2026-02-27-1":"Classroom romance","2026-02-27-2":"You were low, so I took you to our second favourite place, Tunday Kababi.",
+ "2026-03-01-1":"Our first Holi. Just look at her.","2026-03-01-2":"So cool.","2026-03-01-3":"Me, being the support you always need.","x-ph-00":"Holi 2026","2026-03-02-1":"Library romance","2026-03-02-2":"Right before my first trip home to Varanasi as your boyfriend",
+ "2026-03-08-1":"Our first official date, at CP","2026-03-08-2":"Just look at her.","2026-03-08-3":"Baby her.","2026-03-08-4":"So cute.","2026-03-13-1":"Benchmates again","2026-03-13-2":"The day you gave your interview","2026-03-13-3":"The day you got placed. So much fun.",
+ "2026-03-19-1":"Me, admiring you all the time","2026-03-21-1":"The group photo with the legends","2026-03-21-3":"The Chinar gang, signing off from first year","2026-03-29-1":"You ‘helping’ me cook. P.S. I cooked it. (Best sous-chef though.)",
+ "2026-03-30-1":"So much fun XDD","2026-03-30-4":"Her true love: Korean buns","2026-03-30-6":"Me, stuffing my face into yours","2026-03-31-1":"Your first corporate touchpoint, at MG. I was so proud.",
+ "2026-04-12-1":"Our first date in Mumbai. Met you after 15 days.","2026-04-16-1":"Versova beach at sunset. Two corporate baddies after signing off.","2026-04-18-4":"Tired her","2026-04-21-3":"Doolally Mumbai. So fun.","2026-04-28-1":"NEVER-ENDING BEACH DATES","x-wa-03":"Mumbai auto rides, and that aesthetic lighting",
+ "2026-05-01-1":"OUR FIRST AIRBNB IN MUMBAI","2026-05-09-1":"Therapy, again","2026-05-16-1":"The Korean photobooth and our poses. So fun.","x-wa-04":"Korean photobooth","2026-05-19-1":"Tuesday rituals","2026-05-23-1":"You sneaking into my guest house","2026-05-24-1":"Bad food, good company","x-wa-15":"Café Loco mirror selfie",
+ "2026-05-29-2":"Flowers, and you","2026-05-29-4":"Cutu mera","2026-05-30-3":"GOOD FOOOODDDD","x-wa-17":"Cab selfies","2026-06-04-1":"The best companion",
+ "2026-07-12-1":"Back at college","2026-07-22-1":"Lazy afternoons, just us","2026-07-22-2":"The mandatory Offline visit, once again","2026-08-01-2":"You and your sushi against the whole world","x-wa-06":"Khan Market date",
+ "2026-08-13-1":"SSR days. Pure soul.","2026-08-13-2":"The laal-baal-wali didi at work","2026-08-20-1":"SSR days","2026-08-20-2":"All invested","2026-09-14-1":"That cute little outfit. So good looking.","2026-09-18-1":"Social, Hauz Khas. Just look at her.","2026-09-18-3":"Soham, Tanish, and us",
+ "2026-10-08-1":"SSR days, with your little munchkins","2026-10-08-2":"Mandatory attendance selfie","2026-10-17-1":"Majnu ka Tilla, so much fun. Again, look at her.","2026-10-17-4":"We look good, no?",
+ "2026-10-23-1":"Dandiya night. Shortlist the next morning, and still that fit.","2026-10-23-4":"Beautiful Shweta <3","2026-10-24-1":"Diwali party fit","2026-10-24-2":"Diwali party, cheers to us","2026-10-24-5":"I slept, and you took care of me like a baby.",
+ "2026-11-03-1":"Placement season. I was already placed, so I came to support.","2026-11-03-3":"My placement celebration: LeadSquared!","2026-11-12-1":"Oichii date, Safdarjung","2026-11-12-2":"The best dumplings and ramen I’ve had till date",
+ "2026-11-24-1":"Saras food festival at Sunder Nursery. The winters are back.","x-ph-02":"Saras food festival","x-ph-05":"Saras food festival","2026-12-12-1":"A random selfie","x-ph-04":"You got placed at IndiaMART, 14 December. LESSGO.",
+ "x-wa-00":"A random pool outing where it started raining","x-wa-16":"Aesthetic couple XD","x-ph-03":"Passion, day 1"};
+
+ const LOOSE = ["x-wa-00","x-wa-16","x-wa-02","x-wa-05","x-wa-08","x-wa-14","x-ph-03"].map(f=>`p/${f}.jpg`);
+const HER_PHOTOS = [1,2,3,4,5,6,7,8,9].map(n=>`img/her-${n}.jpg`);
+
+const REASONS = [
+  "You picked me up from office in Mumbai, after your own long day.",
+  "We sat through the whole IDA process at MDRC together, and you cheered for me when I made it.",
+  "You call me bubba, and I melt every time.",
+  "You take care of me like a baby when I fall asleep at parties.",
+  "You and your sushi against the whole world.",
+  "The laal-baal-wali didi who loves her little munchkins.",
+  "You called me back that night, and said the words I was too scared to say.",
+  "Our first Airbnb in Mumbai XD",
+  "You went café hopping with me even when you were exhausted.",
+  "You held those New Year balloons like a happy little kid.",
+  "You’re so patient and kind with your SSR munchkins.",
+  "You sat with me at Tunday Kababi until I smiled, and you let me do the same for you.",
+  "You make me want to be better, without ever asking me to.",
+  "You celebrated my LeadSquared like it was your own.",
+  "You’re soft with everyone, even when the world isn’t soft with you.",
+  "Your face when you laugh at your own jokes.",
+  "You make auto rides feel like dates.",
+  "You let me be touchy-touchy on our first date (and only judged me a little).",
+  "That red scarf in Mussoorie.",
+  "You make ordinary Tuesdays feel like something.",
+  "You’re my best friend first. Still.",
+  "You make 1,700 km feel like nothing.",
+  "Your tantrums. Yes, really. I secretly love every one of them.",
+  "Your smile. It fixes my worst days in about two seconds.",
+  "You started as the girl in my row and became my whole world.",
+  "You made me say it first, then said it back.",
+  "You’re brave. You walked into MG like you owned it.",
+  "You always know when I’m overthinking.",
+  "Pink on pink. We look good together and you know it.",
+  "You’re the first person I want to tell everything to.",
+  "Every photo of us, you’re the reason I’m smiling.",
+  "You feel like home."];
+
+const OPEN_WHEN = [
+  { t:"Open when you’re feeling low", img:"p/2026-02-27-2.jpg", p:["Hey bubba. Come here.","Remember 27 February? You were so low, and I took you to Tunday Kababi. That offer never expires. Say the word and we’re going.","Whatever it is, it’s not bigger than you. You’ve handled VIT, MG, Mumbai, IndiaMART and me. You can handle this too. And I’m right here."] },
+  { t:"Open when you miss me", img:"p/2026-04-12-1.jpg", p:["I miss you too. Probably more. (It’s not a competition, but I’m winning.)","Close your eyes and remember our first Mumbai date: how it felt to see each other after so long. That’s what the next time will feel like.","Now call me."] },
+  { t:"Open when you can’t sleep", p:["Can’t sleep? Instead of counting sheep, count all the places we’ve been together.","Offline. Tunday Kababi. CP. Big Chill. Social. Doolally. Therapy. Café Loco. Khan Market. Champa Gali. Majnu ka Tilla. Oichii. Saras…","Still awake? Text me. I probably am too."] },
+  { t:"Open when you’re mad at me", p:["Okay. I probably deserve it.","But remember I’m the guy who was so anxious waiting for your call that night, and nothing has changed. I’m still that nervous about losing you.","Let me fix it. Then let me buy you coffee."] },
+  { t:"Open when the distance feels too much", img:"p/2026-04-12-1.jpg", p:["Hey. I know. I miss you too, all the way from Bangalore.","Remember Mumbai? Fifteen days apart, and then this photo. That’s what every reunion is going to feel like, every single time.","Call me right now, even if it’s late, even if you just want to sit in silence. And start counting down to my next visit, because I’m already planning it."] },
+  { t:"Open when you need a hug", img:"p/2025-12-31-1.jpg", p:["This one’s easy.","Look at this photo. That’s a hug from New Year’s Eve, with your balloon floating above us. Pretend it’s happening right now, because the second I see you, it will.","Until then: consider yourself hugged, bubba. Tightly. For a long time."] },
+  { t:"Open when you need a laugh", img:"p/2026-05-16-1.jpg", p:["Exhibit A: the Korean photobooth.","Exhibit B: Yash and Tanish throwing you in the mud on Holi, and your very angry little walk-off.","Exhibit C: me on our first date. Touchy-touchy. Awkward. Iconic."] },
+  { t:"Open when you doubt yourself", img:"p/2026-03-31-1.jpg", p:["Look at this girl on her first day at MG.","She got there herself. Every bit of it.","Then she got placed at IndiaMART. I have never doubted you for a second, and I’m not starting now."] }];
+
+const LETTER = [
+  `My bubba,`,
+  "A year ago you were the girl in my row. Then you were the girl sitting beside me. Then my best friend. And now, somehow, you’re my whole favourite person. I still don’t fully know how I got this lucky.",
+  "I made this so that you’d have our first year in one place: every café, every auto ride, every silly photo, every little moment I didn’t want either of us to ever forget.",
+  "Thank you for that long day at MDRC, sitting through the IDA process side by side, and for cheering for me even when it didn’t go your way. Thank you for teasing me on that call and making me say it first, because saying “I love you” to you at 1 am that night is still my favourite thing I’ve ever said. Thank you for Mussoorie, for Offline, for Holi, for CP. Thank you for picking me up from office in Mumbai, for our Tuesdays, for Versova sunsets and Therapy. Thank you for taking care of me like a baby, for celebrating my wins louder than I do, and for letting me celebrate yours.",
+  "I love your smile, and honestly, I love your tantrums too. I love how kind you are with your munchkins, how brave you were walking into MG, and how proud I felt watching you get IndiaMART. I love that you’re my best friend first, and my person always.",
+  "Whenever you’re low, come back here. Read it slowly. Open an envelope. Remember how loved you are, because you are, so much, every single day.",
+  "In March, college ends and the distance begins: you in Noida, me in Bangalore. I’m not scared of it, because I know what we are. Every call, every visit, every “reached?” text, I’ll be right there. Distance just means I get to miss you properly, and fall for you all over again every time I land.",
+  "Next stop: Udaipur, you and me, 2027. And every year after that, wherever we go, I just want it to be with you.",
+  "Happy new year, my love."];
+const SIGN = `forever yours, ${ME}`;
+
+/* the last two months before Noida ↔ Bangalore. Edit freely; ticks are saved on her phone. */
+const BUCKET = [
+  "One more Tunday Kababi, just us",
+  "Offline, one last time as students",
+  "A sushi date at Khan Market",
+  "Majnu ka Tilla again (and more photos than food)",
+  "A slow winter picnic at Sunder Nursery",
+  "A last benchmates photo, in our row",
+  "Watch a sunset together somewhere in Delhi",
+  "A photobooth strip for each of our new desks",
+  "One whole lazy day, phones away",
+  "Plan Udaipur, properly, with dates",
+  "Our farewell fit, matching, obviously",
+  "A long hug at the airport (I’ll try not to cry)"];
+/* ================================================================== */
+
+const HP = "M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2.1 0 3.7 1.2 5.4 3.1 1.7-1.9 3.3-3.1 5.4-3.1 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z";
+const heart = (c="heart-svg") => `<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="${HP}"/></svg>`;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const photosOf = m => [...m.days.flatMap(d=>Array.from({length:N[d]||0},(_,i)=>`p/${d}-${i+1}.jpg`)), ...(m.extra||[])];
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* gallery registry for the lightbox */
+const GAL = []; // {photos, cap}
+const gal = (photos, cap) => (GAL.push({photos, cap}) - 1);
+
+$("#gateHello").textContent = `hi ${HER.toLowerCase()} :)`;
+$("#gateTo").textContent = `for ${HER}`;
+
+/* ---------- build page ---------- */
+let html = `
+<section class="wrap hero" id="top">
+  <p class="hand rv">for ${esc(HER)}, from ${esc(ME)}, with all my love</p>
+  <h1 class="display rv">Our first year<span>together.</span></h1>
+  <div class="fan rv" aria-hidden="true">
+    <figure class="pol" style="--r:-9deg;left:0;top:8%"><img src="p/2026-01-31-1.jpg" alt=""></figure>
+    <figure class="pol" style="--r:8deg;left:50%;top:0"><img src="p/2026-10-24-1.jpg" alt=""></figure>
+    <figure class="pol" style="--r:-2deg;left:25%;top:20%"><img src="p/2026-04-12-1.jpg" alt=""></figure>
+  </div>
+  <p class="lede rv">Benchmates, then best friends, then Mussoorie, then one very loud friend named Yash, and then: us. This is our story so far, every chapter of it. Take your time, and tap everything.</p>
+  <div class="rv"><p class="hand" style="font-size:1.3rem">we’ve been us for</p>
+    <div class="counter" id="counter" aria-live="off"><div><b id="cD">0</b><span>days</span></div><div><b id="cH">0</b><span>hours</span></div><div><b id="cM">0</b><span>minutes</span></div><div><b id="cS">0</b><span>seconds</span></div></div></div>
+  <div class="scroll-cue rv">scroll down, slowly</div>
+</section>
+<section class="wrap">
+  <div class="stats">
+    <div class="stat rv"><b>570+</b>photos of us and you this year</div>
+    <div class="stat rv"><b>93</b>different days we stopped to take one</div>
+    <div class="stat rv"><b>7</b>chapters, from best friends to now</div>
+    <div class="stat rv"><b>1</b>favourite person. (that’s you.)</div>
+  </div>
+</section>`;
+
+CHAPTERS.forEach((c,ci)=>{
+  html += `<section class="chapter ${c.bg}" id="${c.id}"><div class="wrap">
+    <header class="ch-head rv"><span class="num">${c.label}</span><h2 class="display">${esc(c.title)}</h2></header>
+    <div class="prose ch-story rv">${c.story.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;
+  if (c.scratch) html += `<div class="scratch rv" id="scratch"><div class="under"><b>${esc(c.scratch.reveal)}</b><span class="hand" style="font-size:1.25rem;margin-top:8px">${esc(c.scratch.sub)}</span></div><canvas aria-label="Scratch card: drag to scratch it off" role="img"></canvas></div><p class="hand" style="font-size:1.2rem;margin-top:8px">${esc(c.scratch.top)} scratch it with your finger</p>`;
+  if (c.stamp) html += `<div class="stamp-zone rv"><button class="btn" type="button" id="stampBtn">${heart()} Stamp it</button><div class="stamp" id="stamp" aria-live="polite">${c.stamp}</div></div>`;
+  html += `<div class="moments">`;
+  c.moments.forEach((m,mi)=>{
+    const ph = photosOf(m), gi = gal(ph, `${m.date} · ${m.title}`);
+    const shown = ph.slice(0,5);
+    html += `<article class="moment rv">
+      <button class="stack ${shown.length===1?"one":""}" type="button" data-gal="${gi}" aria-label="Open ${ph.length} photos: ${esc(m.title)}">
+        ${shown.map(s=>`<figure class="pol"><img src="${s}" alt="" loading="lazy"></figure>`).join("")}
+        <span class="count">${ph.length} photo${ph.length>1?"s":""} · tap</span>
+      </button>
+      <div>
+        <div class="m-date">${esc(m.date)}</div>
+        <h3 class="m-title">${esc(m.title)}</h3>
+        <p class="m-note">${esc(m.note)}</p>
+        ${m.secret?`<button class="peek" type="button" data-peek>${heart()} psst, a secret</button><span class="secret"><span class="m-quote" style="display:block">${esc(m.secret)}</span></span>`:""}
+        ${m.meter?`<div class="meter"><label for="awk-${ci}-${mi}">Be honest: how awkward did I make you?</label><input type="range" min="0" max="10" step="1" value="5" id="awk-${ci}-${mi}" data-meter><output aria-live="polite"></output></div>`:""}
+        ${m.quiz?`<form class="quiz" data-quiz novalidate><label for="q-${ci}-${mi}">Guess the location</label><div class="row"><input id="q-${ci}-${mi}" type="text" placeholder="type your guess" aria-describedby="qe-${ci}-${mi}" autocomplete="off"><button class="btn" type="submit">Check</button></div><div class="err" id="qe-${ci}-${mi}" aria-live="polite"></div><div class="ans" aria-live="polite"></div></form>`:""}
+      </div></article>`;
+  });
+  html += `</div>`;
+  if (c.end) html += `<p class="ch-end rv">${heart()} <span class="hand">${esc(c.end)}</span></p>`;
+  html += `</div></section>`;
+});
+
+const lg = gal(LOOSE, "a little moment I couldn’t leave out");
+html += `<section class="chapter c-petal" id="extras"><div class="wrap">
+  <header class="ch-head rv"><span class="num">in between</span><h2 class="display">The photos that didn’t fit anywhere</h2></header>
+  <div class="prose rv"><p>No date, no story, no reason. They just had to be here. Swipe through them.</p></div></div>
+  <div class="strip rv">${LOOSE.map((s,i)=>`<button type="button" data-gal="${lg}" data-start="${i}" aria-label="Open photo ${i+1}"><figure class="pol"><img src="${s}" alt="" loading="lazy"></figure></button>`).join("")}</div>
+</section>`;
+
+const hg = gal(HER_PHOTOS, "my favourite view, all year");
+html += `<section class="chapter c-cream" id="you"><div class="wrap">
+  <header class="ch-head rv"><span class="num">and then there’s you</span><h2 class="display">My favourite view, all year</h2></header>
+  <div class="prose rv"><p>Some photos where I wasn’t in the frame, because I was too busy looking at you.</p></div>
+  <div class="her-grid rv">${HER_PHOTOS.map((s,i)=>`<button type="button" data-gal="${hg}" data-start="${i}" aria-label="Open photo of you ${i+1}"><img src="${s}" alt="" loading="lazy"></button>`).join("")}</div>
+</div></section>`;
+
+html += `<section class="chapter c-lilac" id="jar"><div class="wrap">
+  <header class="ch-head rv"><span class="num">a jar of reasons</span><h2 class="display">Why you, out of everyone</h2></header>
+  <div class="jar-zone rv">
+    <button class="jar" id="jarBtn" type="button" aria-label="Pull a reason from the jar">
+      <svg viewBox="0 0 200 230" aria-hidden="true"><rect x="58" y="6" width="84" height="26" rx="8" fill="var(--color-cherry)"/><path d="M50 40h100q14 0 14 14v140q0 30-30 30H66q-30 0-30-30V54q0-14 14-14z" fill="var(--color-cream)" stroke="var(--color-cherry)" stroke-width="4"/>
+      <g fill="var(--color-rose)"><path transform="translate(60 120) scale(1.6)" d="${HP}"/><path transform="translate(100 150) scale(1.3) rotate(15)" d="${HP}"/><path transform="translate(70 168) scale(1.2) rotate(-12)" d="${HP}"/><path transform="translate(112 96) scale(1.1)" d="${HP}"/><path transform="translate(80 80) scale(1)" d="${HP}"/></g></svg>
+    </button>
+    <div><div class="slip" id="slip" aria-live="polite">Tap the jar. There are ${REASONS.length} reasons in it (there are more, but the jar was small).</div><p class="slip-count" id="slipCount"></p></div>
+  </div>
+</div></section>`;
+
+html += `<section class="chapter c-peach" id="openwhen"><div class="wrap">
+  <header class="ch-head rv"><span class="num">for later</span><h2 class="display">Open when…</h2></header>
+  <div class="prose rv"><p>Little letters for whenever you need them. Come back to these anytime, especially on the bad days.</p></div>
+  <div class="envs rv">${OPEN_WHEN.map((o,i)=>`<button class="mini-env" type="button" data-ow="${i}">${heart()}<span>${esc(o.t)}</span></button>`).join("")}</div>
+</div></section>`;
+
+html += `<section class="chapter c-sea" id="distance"><div class="wrap">
+  <header class="ch-head rv"><span class="num">what comes next</span><h2 class="display">Noida, meet Bangalore</h2></header>
+  <div class="prose rv">
+    <p>College ends in March. Then you’ll be at IndiaMART in Noida, I’ll be at LeadSquared in Bangalore, and for the first time since we were benchmates, there’ll be a whole country between our desks.</p>
+    <p>I’m not going to pretend it won’t be hard. But we already did fifteen days apart before our first Mumbai date, and the moment I saw you again it felt like no time had passed. We’ll be fine, bubba. We’ll be more than fine.</p>
+  </div>
+  <div class="km rv" aria-label="About 1,700 kilometres apart, and still one us">
+    <div><b>Noida</b><span>you</span></div>
+    <div class="km-line"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="${HP}"/></svg><span>~1,700 km</span></div>
+    <div><b>Bangalore</b><span>me</span></div>
+  </div>
+  <div class="prose rv"><p>My promises for the distance: a good-morning text every day, a call every night (even the sleepy ones), surprise visits whenever I can, and I’ll never let you feel far away.</p></div>
+  <header class="ch-head rv" style="margin-top:var(--space-2xl,48px)"><span class="num">only two months left</span><h2 class="display">Before we go</h2></header>
+  <div class="prose rv"><p>Our last two months in the same city. Tick them off as we do them, one by one.</p></div>
+  <ul class="bucket rv" id="bucket">${BUCKET.map((b,i)=>`<li><label><input type="checkbox" data-b="${i}"><span class="box" aria-hidden="true">${heart()}</span><span>${esc(b)}</span></label></li>`).join("")}</ul>
+  <p class="hand rv" id="bucketCount" style="text-align:center"></p>
+</div></section>`;
+
+html += `<section class="chapter c-wine" id="letter"><div class="wrap">
+  <header class="ch-head rv"><span class="num">the last page</span><h2 class="display">A letter, from me</h2></header>
+  <div class="paper rv" id="paper">${LETTER.map(p=>`<p>${esc(p)}</p>`).join("")}<p class="sign">${esc(SIGN)}</p></div>
+</div></section>`;
+
+html += `<section class="chapter c-wine" id="film"><div class="wrap">
+  <header class="ch-head rv"><span class="num">one more thing</span><h2 class="display">Our year, in one song</h2></header>
+  <div class="prose rv"><p>Every photo of us from this year, set to our song. Play it whenever you miss me, and keep it on your phone forever.</p></div>
+  <div class="film rv">
+    <video id="filmVideo" controls playsinline preload="metadata" poster="video/poster.jpg" src="video/our-first-year.mp4"></video>
+  </div>
+  <div class="film-actions rv">
+    <a class="btn" href="video/our-first-year.mp4" download="Our First Year - Harsh & Shweta.mp4">${heart()} Save it to your phone</a>
+    <p class="film-hint">On iPhone: tap save, open the download, then tap Share → Save Video to put it in your Photos.</p>
+  </div>
+</div></section>
+`;
+
+html += `<section class="finale c-petal" id="finale" style="background:var(--color-blush)">
+  <p class="hand rv">one last question</p>
+  <h2 class="display rv">Will you be mine for 2027 too?</h2>
+  <div class="yn rv" id="yn"><button class="btn" type="button" id="yes">${heart()} Yes</button><button class="btn ghost no" type="button" id="no">No</button></div>
+  <p class="yay" id="yay" aria-live="polite"></p>
+  <div class="ticket" id="ticket" hidden><span class="hand">our next chapter</span><b>Udaipur</b><span>2027 · admit two · Harsh &amp; Shweta</span><small>lakes, sunsets, and you. it’s a date.</small></div>
+  <a class="btn ghost" href="#top">Read it all again</a>
+</section>
+<footer class="end">made with way too much love by ${esc(ME)}, for ${esc(HER)} · 2026</footer>`;
+
+$("#main").innerHTML = html;
+
+/* chapter menu */
+const menuItems = [...CHAPTERS.map(c=>[c.id,c.title]), ["extras","The photos that didn’t fit"], ["you","My favourite view"], ["jar","Jar of reasons"], ["openwhen","Open when…"], ["distance","Noida, meet Bangalore"], ["letter","A letter, from me"], ["film","Our year, in one song"], ["finale","One last question"]];
+$("#menuList").innerHTML = menuItems.map(([id,t],i)=>`<li><a href="#${id}" data-close><span>${i+1}</span>${esc(t)}</a></li>`).join("");
+
+/* ---------- gate ---------- */
+const gate = $("#gate");
+$("#env").addEventListener("click", e=>{
+  e.currentTarget.classList.add("open");
+  burst(e.clientX||innerWidth/2, e.clientY||innerHeight/2, 18);
+  if (SONG && SONG.file) { wantMusic = true; syncMusic(); }
+  setTimeout(()=>{ window.showFW(); setTimeout(()=>gate.classList.add("gone"), 1300); }, REDUCED?100:800);
+});
+
+/* ---------- counter ---------- */
+const start = new Date(START);
+function tick(){
+  let s = Math.max(0, Math.floor((Date.now()-start)/1000));
+  $("#cD").textContent = Math.floor(s/86400); $("#cH").textContent = Math.floor(s%86400/3600);
+  $("#cM").textContent = Math.floor(s%3600/60); $("#cS").textContent = s%60;
+}
+tick(); setInterval(tick,1000);
+
+/* ---------- reveal on scroll ---------- */
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.12, rootMargin:"0px 0px -6% 0px"});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+function revealVisible(){ document.querySelectorAll("#top .rv").forEach(el=>el.classList.add("in")); }
+
+/* progress bar */
+const prog = $("#progress");
+addEventListener("scroll", ()=>{ const h = document.documentElement; prog.style.transform = `scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight)})`; }, {passive:true});
+
+/* album scatter on touch screens: stacks spread out while centred */
+if (matchMedia("(hover: none)").matches && !REDUCED){
+  const so = new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("spread", e.isIntersecting)), {rootMargin:"-38% 0px -38% 0px"});
+  document.querySelectorAll(".stack:not(.one)").forEach(st=>so.observe(st));
+}
+
+/* ---------- hearts ---------- */
+function burst(x,y,n=6){
+  if (REDUCED) return;
+  for (let k=0;k<n;k++){
+    const s=document.createElement("span"); s.className="pop"; s.innerHTML=heart("");
+    s.querySelector("svg").style.cssText="width:100%;height:100%";
+    s.style.left=(x-9)+"px"; s.style.top=(y-9)+"px";
+    s.style.setProperty("--dx",(Math.random()*160-80)+"px"); s.style.setProperty("--dy",(-40-Math.random()*140)+"px");
+    document.body.appendChild(s); setTimeout(()=>s.remove(),1150);
+  }
+}
+document.addEventListener("pointerdown", e=>{ if (!e.target.closest("input,canvas,.modal")) burst(e.clientX,e.clientY,4); });
+const sky = $("#sky");
+for (let i=0;i<(innerWidth<700?8:14);i++){ sky.insertAdjacentHTML("beforeend", `<svg viewBox="0 0 24 24" style="left:${Math.random()*100}%;width:${14+Math.random()*26}px;animation-duration:${18+Math.random()*22}s;animation-delay:-${Math.random()*30}s"><path fill="currentColor" d="${HP}"/></svg>`); }
+
+/* ---------- modals ---------- */
+let lastFocus = null;
+function openModal(m){ lastFocus=document.activeElement; m.classList.add("open"); document.body.classList.add("locked"); setTimeout(()=>m.querySelector(".x").focus(),50); }
+function closeModal(m){ m.classList.remove("open"); document.body.classList.remove("locked"); lastFocus && lastFocus.focus && lastFocus.focus({preventScroll:true}); }
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click", e=>{ if (e.target===m || e.target.closest("[data-close]")) closeModal(m); }));
+addEventListener("keydown", e=>{
+  const open = document.querySelector(".modal.open"); if (!open) return;
+  if (e.key==="Escape") closeModal(open);
+  if (open.id==="lb"){ if(e.key==="ArrowRight") lbStep(1); if(e.key==="ArrowLeft") lbStep(-1); }
+});
+$("#chapBtn").addEventListener("click", ()=>openModal($("#menuModal")));
+
+/* lightbox */
+let lbG=0, lbI=0;
+function lbShow(){ const g=GAL[lbG]; $("#lbImg").src=g.photos[lbI]; const k=g.photos[lbI].split("/").pop().replace(".jpg",""); $("#lbCap").textContent=CAP[k]||g.cap; $("#lbCount").textContent=`${lbI+1} / ${g.photos.length}`; }
+function lbStep(d){ const g=GAL[lbG]; lbI=(lbI+d+g.photos.length)%g.photos.length; lbShow(); }
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-gal]"); if (!b) return;
+  lbG=+b.dataset.gal; lbI=+(b.dataset.start||0); lbShow(); openModal($("#lb"));
+});
+$("#lbPrev").addEventListener("click", ()=>lbStep(-1)); $("#lbNext").addEventListener("click", ()=>lbStep(1));
+let sx=null; $("#lb").addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+$("#lb").addEventListener("touchend",e=>{ if(sx===null)return; const dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>45) lbStep(dx<0?1:-1); sx=null; });
+
+/* secrets */
+document.addEventListener("click", e=>{
+  const p=e.target.closest("[data-peek]"); if(!p) return;
+  const s=p.nextElementSibling; const open=s.classList.toggle("open");
+  p.lastChild.textContent = open ? " shh, close it" : " psst, a secret";
+});
+
+/* meter */
+const AWK=["0? Liar.","Barely. You’re being nice.","A little bit, admit it.","Okay, some.","Fair.","Medium awkward. Medium cute.","Quite awkward, yes.","Very. I’m sorry. (I’m not.)","Extremely. Iconic behaviour.","Off the charts.","10/10. And you still said yes to a second date."];
+document.querySelectorAll("[data-meter]").forEach(r=>{ const o=r.nextElementSibling; const f=()=>o.textContent=AWK[+r.value]; r.addEventListener("input",f); f(); });
+
+/* quiz */
+document.querySelectorAll("[data-quiz]").forEach(f=>f.addEventListener("submit", e=>{
+  e.preventDefault();
+  const inp=f.querySelector("input"), err=f.querySelector(".err"), ans=f.querySelector(".ans");
+  if (!inp.value.trim()){ err.textContent="Type a guess first, cutie."; inp.focus(); return; }
+  err.textContent="";
+  const g=inp.value.trim().toLowerCase(), a=GO_TO_PLACE.trim().toLowerCase(), key=a.split(",")[0].trim();
+  if (a && key && g.includes(key)) ans.textContent=`Correct! ${GO_TO_PLACE}. Our go-to place: good food, good drinks, and us. Of course you knew.`;
+  else if (a) ans.textContent=`Nope! It’s ${GO_TO_PLACE}. Our go-to place. How could you forget 😤`;
+  else ans.textContent=`“${inp.value.trim()}”, hmm. Our go-to place. You know it, I know it, it’s ours.`;
+  const r=f.getBoundingClientRect(); burst(r.left+r.width/2, r.top+20, 12);
+}));
+document.querySelectorAll("[data-quiz] input").forEach(i=>i.addEventListener("input",()=>i.closest("form").querySelector(".err").textContent=""));
+
+/* stamp */
+const sb=$("#stampBtn"); if (sb) sb.addEventListener("click", e=>{ const st=$("#stamp"); st.classList.remove("on"); void st.offsetWidth; st.classList.add("on"); sb.lastChild.textContent=" Stamp it again"; const r=st.getBoundingClientRect(); setTimeout(()=>burst(r.left+r.width/2,r.top+r.height/2,14),250); });
+
+/* scratch card */
+(function(){
+  const box=$("#scratch"); if(!box) return;
+  const cv=box.querySelector("canvas"), ctx=cv.getContext("2d"); let done=false, drawing=false;
+  function paint(){
+    const r=box.getBoundingClientRect(), d=devicePixelRatio||1; cv.width=r.width*d; cv.height=r.height*d; ctx.setTransform(d,0,0,d,0,0);
+    ctx.globalCompositeOperation="source-over";
+    ctx.fillStyle=getComputedStyle(document.documentElement).getPropertyValue("--color-scratch"); ctx.fillRect(0,0,r.width,r.height);
+    ctx.fillStyle=getComputedStyle(document.documentElement).getPropertyValue("--color-cherry");
+    for(let i=0;i<26;i++){ ctx.save(); ctx.translate(Math.random()*r.width, Math.random()*r.height); ctx.scale(.7,.7); ctx.globalAlpha=.25; ctx.fill(new Path2D(HP)); ctx.restore(); }
+    ctx.globalAlpha=1; ctx.font="600 20px 'DM Sans', sans-serif"; ctx.textAlign="center"; ctx.fillStyle=getComputedStyle(document.documentElement).getPropertyValue("--color-wine");
+    ctx.fillText("scratch me ♥", r.width/2, r.height/2+7);
+  }
+  paint();
+  const pos=e=>{ const r=cv.getBoundingClientRect(); return [e.clientX-r.left, e.clientY-r.top]; };
+  function scratch(e){ if(!drawing||done) return; const [x,y]=pos(e); ctx.globalCompositeOperation="destination-out"; ctx.beginPath(); ctx.arc(x,y,24,0,Math.PI*2); ctx.fill(); }
+  function check(){
+    const d=ctx.getImageData(0,0,cv.width,cv.height).data; let clear=0; for(let i=3;i<d.length;i+=64) if(d[i]===0) clear++;
+    if (clear/(d.length/64) > .45 && !done){ done=true; cv.classList.add("done"); const r=box.getBoundingClientRect(); burst(r.left+r.width/2,r.top+r.height/2,24); }
+  }
+  cv.addEventListener("pointerdown",e=>{drawing=true; cv.setPointerCapture(e.pointerId); scratch(e);});
+  cv.addEventListener("pointermove",scratch);
+  cv.addEventListener("pointerup",()=>{drawing=false; check();});
+  cv.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ done=true; cv.classList.add("done"); }});
+  cv.tabIndex=0;
+})();
+
+/* jar */
+let bag=[], pulled=0;
+$("#jarBtn").addEventListener("click", e=>{
+  if (!bag.length) bag = REASONS.map((_,i)=>i).sort(()=>Math.random()-.5);
+  const s=$("#slip"); s.textContent=REASONS[bag.pop()]; pulled++;
+  s.classList.remove("flash"); void s.offsetWidth; s.classList.add("flash");
+  $("#slipCount").textContent = pulled>=REASONS.length ? "That’s all of them. Tap again to start over (I’ll write more)." : `${pulled} of ${REASONS.length}`;
+  burst(e.clientX,e.clientY,8);
+});
+
+/* open when */
+document.addEventListener("click", e=>{
+  const b=e.target.closest("[data-ow]"); if(!b) return;
+  const o=OPEN_WHEN[+b.dataset.ow];
+  $("#noteCard").innerHTML = `<h3>${esc(o.t)}</h3>${o.p.map(p=>`<p>${esc(p)}</p>`).join("")}${o.img?`<img src="${o.img}" alt="">`:""}<p style="text-align:right;color:var(--color-cherry)">${esc(ME)}</p>`;
+  openModal($("#noteModal"));
+});
+
+/* bucket list */
+(function(){
+  const K="bucket-v1", st=JSON.parse(localStorage.getItem(K)||"[]");
+  const boxes=[...document.querySelectorAll("[data-b]")];
+  const count=()=>{ const n=boxes.filter(b=>b.checked).length; $("#bucketCount").textContent = n===boxes.length ? "All done. Now we’re ready for anything." : n ? `${n} of ${boxes.length} done. Keep going.` : `${boxes.length} things, two months, one us.`; };
+  boxes.forEach(b=>{ b.checked=!!st[+b.dataset.b]; b.addEventListener("change",e=>{ st[+b.dataset.b]=b.checked; localStorage.setItem(K,JSON.stringify(st)); if(b.checked){ const r=b.closest("label").getBoundingClientRect(); burst(r.left+24,r.top+r.height/2,8);} count(); }); });
+  count();
+})();
+
+/* new year fireworks */
+(function(){
+  const fw=$("#fw"), cv=$("#fwCanvas"), ctx=cv.getContext("2d"); let W,H,D, parts=[], rockets=[], running=false, raf=0, auto=0, ac=null, flash=0;
+  const PICS=['2026-01-31-2','2025-12-31-1','2026-02-23-1','2026-02-25-1','2026-03-08-2','2026-03-30-6','2026-04-12-1','2026-04-16-1','2026-04-21-1','2026-05-01-1','2026-05-16-1','2026-07-22-1','2026-09-18-1','2026-10-17-4','2026-10-24-1','2026-11-24-1','2026-12-12-1','2026-01-19-2','2026-02-01-6'].map(n=>`p/${n}.jpg`);
+  let picI=0, picOn=false, bursts=0, lastPic=0;
+  function photo(x,y){
+    const box=$("#fwPics"); if(!picOn || box.children.length>=3) return;
+    const now=performance.now(); if(now-lastPic<1100) return; lastPic=now;
+    const vw=innerWidth, vh=innerHeight, px=Math.min(Math.max(x/D, vw*.16), vw*.84), py=Math.min(Math.max(y/D, vh*.2), vh*.8);
+    const f=document.createElement('figure'); f.className='fw-pic';
+    f.style.left=px+'px'; f.style.top=py+'px';
+    f.style.setProperty('--r',(Math.random()*16-8).toFixed(1)+'deg');
+    f.style.setProperty('--dx',((px<vw/2?-1:1)*(20+Math.random()*50)).toFixed(0)+'px');
+    f.style.setProperty('--dy',(-30-Math.random()*60).toFixed(0)+'px');
+    f.innerHTML=`<img src="${PICS[picI++%PICS.length]}" alt="">`;
+    box.appendChild(f); setTimeout(()=>f.remove(),5300);
+  }
+  const COLS=[[350,90,62],[20,95,60],[45,100,62],[330,85,72],[0,0,98],[280,70,70],[160,70,60]];
+  const PHONE = matchMedia("(max-width: 700px)").matches;
+  function size(){ D=Math.min(devicePixelRatio||1, PHONE?1.5:2); W=cv.width=innerWidth*D; H=cv.height=innerHeight*D; }
+  function sound(kind){ try{
+    ac = ac || new (window.AudioContext||window.webkitAudioContext)(); const t=ac.currentTime;
+    if(kind==="launch"){ const o=ac.createOscillator(), g=ac.createGain(); o.type="sine"; o.frequency.setValueAtTime(300,t); o.frequency.exponentialRampToValueAtTime(1400,t+.7); g.gain.setValueAtTime(.014,t); g.gain.exponentialRampToValueAtTime(.0001,t+.8); o.connect(g).connect(ac.destination); o.start(t); o.stop(t+.8); return; }
+    const len=ac.sampleRate*(kind==="boom"?1.6:.7), b=ac.createBuffer(1,len,ac.sampleRate), d=b.getChannelData(0);
+    for(let i=0;i<len;i++){ const e=Math.pow(1-i/len, kind==="boom"?3:6); d[i]=(Math.random()*2-1)*e*(kind==="crackle"&&Math.random()<.92?0:1); }
+    const src=ac.createBufferSource(); src.buffer=b; const f=ac.createBiquadFilter(); f.type=kind==="boom"?"lowpass":"highpass"; f.frequency.value=kind==="boom"?900:2500;
+    const g=ac.createGain(); g.gain.value=kind==="boom"?.3:.07; src.connect(f).connect(g).connect(ac.destination); src.start(t+(kind==="crackle"?.25:0));
+  }catch(e){} }
+  function launch(x,big){
+    x = x ?? W*(.15+Math.random()*.7);
+    rockets.push({x, y:H, vx:(Math.random()-.5)*1.2*D, vy:-(H/62 + Math.random()*H/180)/1, ty:H*(.12+Math.random()*.33), big:!!big, c:COLS[Math.floor(Math.random()*COLS.length)]});
+    sound("launch");
+  }
+  function explode(r){
+    const n = Math.round((r.big?220:120+Math.floor(Math.random()*60))*(PHONE?.6:1)), sp=(r.big?7.5:5)*D, heart=Math.random()<.3||r.big;
+    for(let i=0;i<n;i++){
+      let a=Math.PI*2*i/n, v;
+      if(heart){ const tt=a; const hx=16*Math.pow(Math.sin(tt),3), hy=-(13*Math.cos(tt)-5*Math.cos(2*tt)-2*Math.cos(3*tt)-Math.cos(4*tt)); v={x:hx/16*sp*(.95+Math.random()*.1), y:hy/16*sp*(.95+Math.random()*.1)}; }
+      else { const s=sp*(.35+Math.random()*.65); v={x:Math.cos(a)*s, y:Math.sin(a)*s}; }
+      const c = Math.random()<.15?[45,100,85]:r.c;
+      parts.push({x:r.x,y:r.y,vx:v.x,vy:v.y,life:1,decay:.008+Math.random()*.012,c,s:(1.4+Math.random()*1.6)*D, tw:Math.random()<.35});
+    }
+    const fl=$("#fwFlash"); fl.style.setProperty("--fa", r.big?.5:.22); fl.classList.remove("go"); void fl.offsetWidth; fl.classList.add("go");
+    sound("boom"); sound("crackle");
+    bursts++; if(r.big || bursts%3===0) photo(r.x, r.y);
+    if(r.big){ fw.classList.remove("shake"); void fw.offsetWidth; fw.classList.add("shake"); }
+  }
+  function frame(){
+    if(!running) return;
+    ctx.globalCompositeOperation="source-over"; ctx.fillStyle="rgba(18,6,14,0.25)"; ctx.fillRect(0,0,W,H); if(Math.random()<.04){ ctx.fillStyle="rgba(18,6,14,1)"; ctx.globalAlpha=.06; ctx.fillRect(0,0,W,H); ctx.globalAlpha=1; }
+    ctx.globalCompositeOperation="lighter";
+    rockets=rockets.filter(r=>{ r.x+=r.vx; r.y+=r.vy; r.vy*=.985;
+      ctx.fillStyle=`hsl(40 100% 75%)`; ctx.beginPath(); ctx.arc(r.x,r.y,2.2*D,0,7); ctx.fill();
+      for(let k=0;k<2;k++) parts.push({x:r.x,y:r.y,vx:(Math.random()-.5)*.6*D,vy:Math.random()*1.5*D,life:.6,decay:.03,c:[40,100,70],s:1.2*D});
+      if(r.y<=r.ty||r.vy>-1){ explode(r); return false; } return true; });
+    parts=parts.filter(p=>{ p.x+=p.vx; p.y+=p.vy; p.vx*=.975; p.vy=p.vy*.975+.045*D; p.life-=p.decay;
+      if(p.life<=0) return false;
+      const a = p.tw ? p.life*(Math.random()<.5?1:.2) : p.life;
+      ctx.fillStyle=`hsla(${p.c[0]} ${p.c[1]}% ${p.c[2]}% / ${a})`; ctx.beginPath(); ctx.arc(p.x,p.y,p.s*(.5+p.life*.6),0,7); ctx.fill(); return true; });
+    raf=requestAnimationFrame(frame);
+  }
+  function show(){
+    if(running) return; running=true; fw.hidden=false; PICS.forEach(src=>{ const i=new Image(); i.src=src; }); size(); document.body.classList.add("locked");
+    ctx.fillStyle="#12060e"; ctx.fillRect(0,0,W,H);
+    const a=$("#audio"); if(a) a.volume=.35;
+    requestAnimationFrame(()=>fw.classList.add("on")); $("#fwClose").focus({preventScroll:true});
+    const txt=$("#fwText"), cnt=$("#fwCount");
+    if (REDUCED){ txt.classList.add("on"); return; }
+    frame();
+    const steps=["3","2","1"]; steps.forEach((n,i)=>setTimeout(()=>{ if(!running) return; cnt.textContent=n; cnt.classList.remove("pop"); void cnt.offsetWidth; cnt.classList.add("pop"); sound("launch"); }, 900+i*1000));
+    setTimeout(()=>{ if(!running) return;
+      for(let k=0;k<5;k++) setTimeout(()=>launch(W*(.12+k*.19), k===2), k*90);
+      setTimeout(()=>txt.classList.add("on"), 900);
+      setTimeout(()=>{ picOn=true; }, 2600);
+      let n=0; auto=setInterval(()=>{ const m=1+Math.floor(Math.random()*3); for(let k=0;k<m;k++) setTimeout(()=>launch(null, Math.random()<.18),k*160); if(++n%9===0) for(let k=0;k<6;k++) setTimeout(()=>launch(W*(.1+k*.16), k%2===0), k*120); }, 850);
+    }, 3900);
+  }
+  function hide(){
+    running=false; picOn=false; clearInterval(auto); $("#fwPics").innerHTML=''; cancelAnimationFrame(raf); parts=[]; rockets=[];
+    fw.classList.remove("on"); $("#fwText").classList.remove("on");
+    const a=$("#audio"); if(a) a.volume=1;
+    setTimeout(()=>{ fw.hidden=true; document.body.classList.remove("locked"); scrollTo(0,0); revealVisible(); $("#top").focus?.({preventScroll:true}); }, 600);
+  }
+  window.showFW = show;
+  $("#fwGo").addEventListener("click", e=>{ e.stopPropagation(); hide(); });
+  $("#fwClose").addEventListener("click", e=>{ e.stopPropagation(); hide(); });
+  fw.addEventListener("pointerdown", e=>{ if(e.target.closest(".fw-x")||!running||REDUCED) return; launch(e.clientX*D, Math.random()<.35); });
+  addEventListener("keydown", e=>{ if(e.key==="Escape" && running) hide(); });
+  addEventListener("resize", ()=>{ if(running) size(); });
+})();
+
+/* finale */
+const no=$("#no"); let dodges=0;
+const NO_LINES=["Wrong button.","Try again ;)","Nope, not that one.","It’s moving for a reason.","The other one, Shweta."];
+function dodge(){ dodges++; const yn=$("#yn").getBoundingClientRect(); const x=(Math.random()-.5)*Math.min(yn.width,300), y=(Math.random()-.5)*90; no.style.transform=`translate(${x}px,${y}px)`; $("#yay").textContent=NO_LINES[dodges%NO_LINES.length]; }
+no.addEventListener("pointerenter", dodge); no.addEventListener("click", e=>{ e.preventDefault(); dodge(); });
+$("#yes").addEventListener("click", e=>{
+  $("#yay").textContent="I knew it. Noida, Bangalore, anywhere: still us. Happy new year, my love.";
+  const tk=$("#ticket"); tk.hidden=false; requestAnimationFrame(()=>tk.classList.add("on"));
+  no.style.display="none";
+  const r=e.currentTarget.getBoundingClientRect();
+  for (let k=0;k<5;k++) setTimeout(()=>burst(r.left+r.width/2+(Math.random()-.5)*200, r.top+(Math.random()-.5)*120, 14), k*180);
+});
+
+/* music */
+const audio=$("#audio"), mb=$("#musicBtn"); let wantMusic=false;
+if (SONG && SONG.file){ mb.hidden=false; audio.src=SONG.file; }
+function syncMusic(){ if(!SONG||!SONG.file) return; if(wantMusic){ audio.play().then(()=>{mb.classList.add("playing"); $("#musicLabel").textContent=`${SONG.title}`;}).catch(()=>{}); } else { audio.pause(); mb.classList.remove("playing"); $("#musicLabel").textContent="play our song"; } mb.setAttribute("aria-pressed",wantMusic); }
+mb.addEventListener("click", ()=>{ wantMusic=!wantMusic; syncMusic(); });
+const film=$("#filmVideo"); let resume=false;
+if (film){ film.addEventListener("play", ()=>{ resume=wantMusic; if(wantMusic){ wantMusic=false; syncMusic(); } });
+  const back=()=>{ if(resume){ wantMusic=true; syncMusic(); resume=false; } }; film.addEventListener("pause", back); film.addEventListener("ended", back); }
+</script>
+</body>
+</html>
