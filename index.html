@@ -629,6 +629,7 @@ const heart = (c="heart-svg") => `<svg class="${c}" viewBox="0 0 24 24" aria-hid
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const photosOf = m => [...m.days.flatMap(d=>Array.from({length:N[d]||0},(_,i)=>`p/${d}-${i+1}.jpg`)), ...(m.extra||[])];
+const th = src => src.replace(/^p\//,"t/").replace(/^img\//,"t/img-");
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* gallery registry for the lightbox */
@@ -644,9 +645,9 @@ let html = `
   <p class="hand rv">for ${esc(HER)}, from ${esc(ME)}, with all my love</p>
   <h1 class="display rv">Our first year<span>together.</span></h1>
   <div class="fan rv" aria-hidden="true">
-    <figure class="pol" style="--r:-9deg;left:0;top:8%"><img src="p/2026-01-31-1.jpg" alt=""></figure>
-    <figure class="pol" style="--r:8deg;left:50%;top:0"><img src="p/2026-10-24-1.jpg" alt=""></figure>
-    <figure class="pol" style="--r:-2deg;left:25%;top:20%"><img src="p/2026-04-12-1.jpg" alt=""></figure>
+    <figure class="pol" style="--r:-9deg;left:0;top:8%"><img src="t/2026-01-31-1.jpg" alt=""></figure>
+    <figure class="pol" style="--r:8deg;left:50%;top:0"><img src="t/2026-10-24-1.jpg" alt=""></figure>
+    <figure class="pol" style="--r:-2deg;left:25%;top:20%"><img src="t/2026-04-12-1.jpg" alt=""></figure>
   </div>
   <p class="lede rv">Benchmates, then best friends, then Mussoorie, then one very loud friend named Yash, and then: us. This is our story so far, every chapter of it. Take your time, and tap everything.</p>
   <div class="rv"><p class="hand" style="font-size:1.3rem">we’ve been us for</p>
@@ -674,7 +675,7 @@ CHAPTERS.forEach((c,ci)=>{
     const shown = ph.slice(0,5);
     html += `<article class="moment rv">
       <button class="stack ${shown.length===1?"one":""}" type="button" data-gal="${gi}" aria-label="Open ${ph.length} photos: ${esc(m.title)}">
-        ${shown.map(s=>`<figure class="pol"><img src="${s}" alt="" loading="lazy"></figure>`).join("")}
+        ${shown.map(s=>`<figure class="pol"><img src="${th(s)}" decoding="async" alt="" loading="lazy"></figure>`).join("")}
         <span class="count">${ph.length} photo${ph.length>1?"s":""} · tap</span>
       </button>
       <div>
@@ -695,14 +696,14 @@ const lg = gal(LOOSE, "a little moment I couldn’t leave out");
 html += `<section class="chapter c-petal" id="extras"><div class="wrap">
   <header class="ch-head rv"><span class="num">in between</span><h2 class="display">The photos that didn’t fit anywhere</h2></header>
   <div class="prose rv"><p>No date, no story, no reason. They just had to be here. Swipe through them.</p></div></div>
-  <div class="strip rv">${LOOSE.map((s,i)=>`<button type="button" data-gal="${lg}" data-start="${i}" aria-label="Open photo ${i+1}"><figure class="pol"><img src="${s}" alt="" loading="lazy"></figure></button>`).join("")}</div>
+  <div class="strip rv">${LOOSE.map((s,i)=>`<button type="button" data-gal="${lg}" data-start="${i}" aria-label="Open photo ${i+1}"><figure class="pol"><img src="${th(s)}" decoding="async" alt="" loading="lazy"></figure></button>`).join("")}</div>
 </section>`;
 
 const hg = gal(HER_PHOTOS, "my favourite view, all year");
 html += `<section class="chapter c-cream" id="you"><div class="wrap">
   <header class="ch-head rv"><span class="num">and then there’s you</span><h2 class="display">My favourite view, all year</h2></header>
   <div class="prose rv"><p>Some photos where I wasn’t in the frame, because I was too busy looking at you.</p></div>
-  <div class="her-grid rv">${HER_PHOTOS.map((s,i)=>`<button type="button" data-gal="${hg}" data-start="${i}" aria-label="Open photo of you ${i+1}"><img src="${s}" alt="" loading="lazy"></button>`).join("")}</div>
+  <div class="her-grid rv">${HER_PHOTOS.map((s,i)=>`<button type="button" data-gal="${hg}" data-start="${i}" aria-label="Open photo of you ${i+1}"><img src="${th(s)}" decoding="async" alt="" loading="lazy"></button>`).join("")}</div>
 </div></section>`;
 
 html += `<section class="chapter c-lilac" id="jar"><div class="wrap">
@@ -931,7 +932,7 @@ document.addEventListener("click", e=>{
 /* new year fireworks */
 (function(){
   const fw=$("#fw"), cv=$("#fwCanvas"), ctx=cv.getContext("2d"); let W,H,D, parts=[], rockets=[], running=false, raf=0, auto=0, ac=null, flash=0;
-  const PICS=['2026-01-31-2','2025-12-31-1','2026-02-23-1','2026-02-25-1','2026-03-08-2','2026-03-30-6','2026-04-12-1','2026-04-16-1','2026-04-21-1','2026-05-01-1','2026-05-16-1','2026-07-22-1','2026-09-18-1','2026-10-17-4','2026-10-24-1','2026-11-24-1','2026-12-12-1','2026-01-19-2','2026-02-01-6'].map(n=>`p/${n}.jpg`);
+  const PICS=['2026-01-31-2','2025-12-31-1','2026-02-23-1','2026-02-25-1','2026-03-08-2','2026-03-30-6','2026-04-12-1','2026-04-16-1','2026-04-21-1','2026-05-01-1','2026-05-16-1','2026-07-22-1','2026-09-18-1','2026-10-17-4','2026-10-24-1','2026-11-24-1','2026-12-12-1','2026-01-19-2','2026-02-01-6'].map(n=>`t/${n}.jpg`);
   let picI=0, picOn=false, bursts=0, lastPic=0;
   function photo(x,y){
     const box=$("#fwPics"); if(!picOn || box.children.length>=3) return;
